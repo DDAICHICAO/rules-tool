@@ -1,10 +1,10 @@
 # Egern 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，上游数据源为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5f39b26c07d3`）。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5f39b26c07d3`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.yaml`
-- **支持规则类型**：精确、后缀、关键词、正则
-- **订阅地址格式**：`https://raw.githubusercontent.com/DDAICHICAO/rules-tool/egern/domain/{名称}.yaml`
+- **支持域名规则类型**：精确、后缀、关键词、正则
+- **订阅地址格式**：`https://raw.githubusercontent.com/DDAICHICAO/rules-tool/egern/{domain|ip}/{名称}.yaml`
 
 ## 配置示例
 
@@ -14,8 +14,8 @@ rules:
       match: "https://raw.githubusercontent.com/DDAICHICAO/rules-tool/egern/domain/cn.yaml"
       policy: DIRECT
   - rule_set:
-      match: "https://raw.githubusercontent.com/DDAICHICAO/rules-tool/egern/domain/geolocation-!cn.yaml"
-      policy: PROXY
+      match: "https://raw.githubusercontent.com/DDAICHICAO/rules-tool/egern/ip/cn.yaml"
+      policy: DIRECT
 ```
 
 ## 产物清单
@@ -64,6 +64,11 @@ rules:
 | `domain/whatsapp.yaml` | 11 |
 | `domain/xai.yaml` | 5 |
 | `domain/youtube.yaml` | 178 |
+| `ip/apple.yaml` | 21 |
+| `ip/cn.yaml` | 10432 |
+| `ip/google.yaml` | 1067 |
+| `ip/private.yaml` | 18 |
+| `ip/telegram.yaml` | 12 |
 
 ## 许可与来源
 
