@@ -1,6 +1,6 @@
 # Egern 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5f39b26c07d3`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`bfd9b4bf3f68`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.yaml`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -34,7 +34,7 @@ rules:
 | `domain/category-ai-chat-!cn.yaml` | 220 |
 | `domain/category-pt.yaml` | 127 |
 | `domain/cloudflare.yaml` | 76 |
-| `domain/cn.yaml` | 8571 |
+| `domain/cn.yaml` | 8570 |
 | `domain/cursor.yaml` | 5 |
 | `domain/dazn.yaml` | 8 |
 | `domain/deepseek.yaml` | 2 |
@@ -77,7 +77,7 @@ rules:
 | `domain/speedtest.yaml` | 21 |
 | `domain/spotify.yaml` | 28 |
 | `domain/steam.yaml` | 61 |
-| `domain/steam@cn.yaml` | 17 |
+| `domain/steam@cn.yaml` | 18 |
 | `domain/telegram.yaml` | 21 |
 | `domain/tiktok.yaml` | 40 |
 | `domain/twitch.yaml` | 35 |
@@ -87,7 +87,7 @@ rules:
 | `domain/xbox.yaml` | 42 |
 | `domain/youtube.yaml` | 178 |
 | `ip/apple.yaml` | 21 |
-| `ip/cn.yaml` | 10432 |
+| `ip/cn.yaml` | 10424 |
 | `ip/google.yaml` | 1067 |
 | `ip/private.yaml` | 18 |
 | `ip/telegram.yaml` | 12 |
