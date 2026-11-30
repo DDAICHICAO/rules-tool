@@ -1,10 +1,10 @@
 # sing-box 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，上游数据源为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5f39b26c07d3`）。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5f39b26c07d3`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.srs`
-- **支持规则类型**：精确、后缀、关键词、正则
-- **订阅地址格式**：`https://raw.githubusercontent.com/DDAICHICAO/rules-tool/sing-box/domain/{名称}.srs`
+- **支持域名规则类型**：精确、后缀、关键词、正则
+- **订阅地址格式**：`https://raw.githubusercontent.com/DDAICHICAO/rules-tool/sing-box/{domain|ip}/{名称}.srs`
 
 ## 配置示例
 
@@ -13,7 +13,7 @@
   "route": {
     "rule_set": [
       { "tag": "cn", "type": "remote", "format": "binary", "url": "https://raw.githubusercontent.com/DDAICHICAO/rules-tool/sing-box/domain/cn.srs" },
-      { "tag": "geolocation-!cn", "type": "remote", "format": "binary", "url": "https://raw.githubusercontent.com/DDAICHICAO/rules-tool/sing-box/domain/geolocation-!cn.srs" }
+      { "tag": "cn-ip", "type": "remote", "format": "binary", "url": "https://raw.githubusercontent.com/DDAICHICAO/rules-tool/sing-box/ip/cn.srs" }
     ]
   }
 }
@@ -65,6 +65,11 @@
 | `domain/whatsapp.srs` | 11 |
 | `domain/xai.srs` | 5 |
 | `domain/youtube.srs` | 178 |
+| `ip/apple.srs` | 21 |
+| `ip/cn.srs` | 10432 |
+| `ip/google.srs` | 1067 |
+| `ip/private.srs` | 18 |
+| `ip/telegram.srs` | 12 |
 
 ## 许可与来源
 
