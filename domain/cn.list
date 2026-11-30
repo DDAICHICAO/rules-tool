@@ -60,8 +60,6 @@ HOST-SUFFIX,123860.com,cn
 HOST-SUFFIX,123912.com,cn
 HOST-SUFFIX,123952.com,cn
 HOST-SUFFIX,123957.com,cn
-HOST-SUFFIX,123juzi.com,cn
-HOST-SUFFIX,123juzi.net,cn
 HOST-SUFFIX,123pan.cn,cn
 HOST-SUFFIX,123pan.com,cn
 HOST-SUFFIX,123panpay.com,cn
@@ -7627,6 +7625,7 @@ HOST-SUFFIX,wooyun.org,cn
 HOST-SUFFIX,woozooo.com,cn
 HOST-SUFFIX,woread.com.cn,cn
 HOST-SUFFIX,workbuddy.cn,cn
+HOST-SUFFIX,workbuddy.host,cn
 HOST-SUFFIX,workercn.cn,cn
 HOST-SUFFIX,worktile.com,cn
 HOST-SUFFIX,worldofship.cn,cn
