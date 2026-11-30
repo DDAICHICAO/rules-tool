@@ -25,6 +25,14 @@ REPO_ROOT = SCRIPT_DIR.parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
+from ip_builder import (
+    render_egern_ip,
+    render_mihomo_ip_text,
+    render_quanx_ip,
+    render_singbox_ip_source,
+    render_surge_ip,
+    resolve_ip_rules,
+)
 from v2fly_parser import RULE_TYPES, V2FlyDataParser, parse_custom_surge_file
 
 
@@ -170,6 +178,7 @@ def render_branch_readme(
                 "```ini\n"
                 "[Rule]\n"
                 f"RULE-SET,https://raw.githubusercontent.com/{repo_slug}/surge/domain/cn.list,DIRECT\n"
+                f"RULE-SET,https://raw.githubusercontent.com/{repo_slug}/surge/ip/cn.list,DIRECT\n"
                 f"RULE-SET,https://raw.githubusercontent.com/{repo_slug}/surge/domain/geolocation-!cn.list,PROXY\n"
                 "```"
             ),
@@ -181,8 +190,8 @@ def render_branch_readme(
             "example": (
                 "```ini\n"
                 "[filter_remote]\n"
-                f"https://raw.githubusercontent.com/{repo_slug}/quanx/domain/cn.list, tag=CN, force-policy=direct, enabled=true\n"
-                f"https://raw.githubusercontent.com/{repo_slug}/quanx/domain/geolocation-!cn.list, tag=PROXY, force-policy=proxy, enabled=true\n"
+                f"https://raw.githubusercontent.com/{repo_slug}/quanx/domain/cn.list, tag=CN-DOMAIN, force-policy=direct, enabled=true\n"
+                f"https://raw.githubusercontent.com/{repo_slug}/quanx/ip/cn.list, tag=CN-IP, force-policy=direct, enabled=true\n"
                 "```"
             ),
         },
@@ -197,8 +206,8 @@ def render_branch_readme(
                 f'      match: "https://raw.githubusercontent.com/{repo_slug}/egern/domain/cn.yaml"\n'
                 "      policy: DIRECT\n"
                 "  - rule_set:\n"
-                f'      match: "https://raw.githubusercontent.com/{repo_slug}/egern/domain/geolocation-!cn.yaml"\n'
-                "      policy: PROXY\n"
+                f'      match: "https://raw.githubusercontent.com/{repo_slug}/egern/ip/cn.yaml"\n'
+                "      policy: DIRECT\n"
                 "```"
             ),
         },
@@ -212,7 +221,7 @@ def render_branch_readme(
                 '  "route": {\n'
                 '    "rule_set": [\n'
                 f'      {{ "tag": "cn", "type": "remote", "format": "binary", "url": "https://raw.githubusercontent.com/{repo_slug}/sing-box/domain/cn.srs" }},\n'
-                f'      {{ "tag": "geolocation-!cn", "type": "remote", "format": "binary", "url": "https://raw.githubusercontent.com/{repo_slug}/sing-box/domain/geolocation-!cn.srs" }}\n'
+                f'      {{ "tag": "cn-ip", "type": "remote", "format": "binary", "url": "https://raw.githubusercontent.com/{repo_slug}/sing-box/ip/cn.srs" }}\n'
                 "    ]\n"
                 "  }\n"
                 "}\n"
@@ -232,6 +241,12 @@ def render_branch_readme(
                 "    format: mrs\n"
                 f"    url: https://raw.githubusercontent.com/{repo_slug}/mihomo/domain/cn.mrs\n"
                 "    interval: 86400\n"
+                "  cn-ip:\n"
+                "    type: http\n"
+                "    behavior: ipcidr\n"
+                "    format: mrs\n"
+                f"    url: https://raw.githubusercontent.com/{repo_slug}/mihomo/ip/cn.mrs\n"
+                "    interval: 86400\n"
                 "```"
             ),
         },
@@ -242,11 +257,12 @@ def render_branch_readme(
 
     return (
         f"# {meta['title']}\n\n"
-        f"本分支由 GitHub Actions 自动构建并推送，上游数据源为 "
-        f"[v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`{short_sha}`）。\n\n"
+        f"本分支由 GitHub Actions 自动构建并推送，域名上游为 "
+        f"[v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`{short_sha}`），"
+        "IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。\n\n"
         f"- **产物格式**：`.{meta['ext']}`\n"
-        f"- **支持规则类型**：{meta['types']}\n"
-        f"- **订阅地址格式**：`https://raw.githubusercontent.com/{repo_slug}/{platform}/domain/{{名称}}.{meta['ext']}`\n\n"
+        f"- **支持域名规则类型**：{meta['types']}\n"
+        f"- **订阅地址格式**：`https://raw.githubusercontent.com/{repo_slug}/{platform}/{{domain|ip}}/{{名称}}.{meta['ext']}`\n\n"
         "## 配置示例\n\n"
         f"{meta['example']}\n\n"
         "## 产物清单\n\n"
@@ -268,6 +284,8 @@ def build_all(
     compile_binary: bool,
     singbox_bin: str,
     mihomo_bin: str,
+    ip_config_path: Optional[Path] = None,
+    custom_ip_dir: Optional[Path] = None,
 ) -> dict:
     """执行完整构建流程，返回 manifest 字典。"""
     config = json.loads(config_path.read_text(encoding="utf-8"))
@@ -393,6 +411,72 @@ def build_all(
                 )
                 platform_items["mihomo"].append((rel, mh_count))
 
+    # 构建 IP 规则（如配置了 ip-rules.json）
+    canonical_ips: Dict[str, Dict[str, List[str]]] = {}
+    if ip_config_path and ip_config_path.is_file():
+        ip_cfg = json.loads(ip_config_path.read_text(encoding="utf-8"))
+        canonical_ips = resolve_ip_rules(ip_cfg, custom_ip_dir=custom_ip_dir)
+
+    for name, cidrs in sorted(canonical_ips.items()):
+        # 1. Surge IP
+        surge_content, surge_count = render_surge_ip(cidrs)
+        if surge_count > 0:
+            rel = f"ip/{name}.list"
+            out = dist_dir / "surge" / rel
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(surge_content, encoding="utf-8", newline="\n")
+            platform_items["surge"].append((rel, surge_count))
+
+        # 2. Quantumult X IP
+        quanx_content, quanx_count = render_quanx_ip(name, cidrs)
+        if quanx_count > 0:
+            rel = f"ip/{name}.list"
+            out = dist_dir / "quanx" / rel
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(quanx_content, encoding="utf-8", newline="\n")
+            platform_items["quanx"].append((rel, quanx_count))
+
+        # 3. Egern IP
+        egern_content, egern_count = render_egern_ip(cidrs)
+        if egern_count > 0:
+            rel = f"ip/{name}.yaml"
+            out = dist_dir / "egern" / rel
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(egern_content, encoding="utf-8", newline="\n")
+            platform_items["egern"].append((rel, egern_count))
+
+        # 4. sing-box IP
+        sb_obj, sb_count = render_singbox_ip_source(cidrs)
+        if sb_obj is not None and sb_count > 0:
+            src_json = inter_dir / "sing-box" / "ip" / f"{name}.json"
+            src_json.parent.mkdir(parents=True, exist_ok=True)
+            src_json.write_text(
+                json.dumps(sb_obj, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+                newline="\n",
+            )
+            if has_singbox:
+                rel = f"ip/{name}.srs"
+                out = dist_dir / "sing-box" / rel
+                out.parent.mkdir(parents=True, exist_ok=True)
+                run_cmd([singbox_bin, "rule-set", "compile", str(src_json), "-o", str(out)])
+                platform_items["sing-box"].append((rel, sb_count))
+
+        # 5. mihomo IP
+        mh_content, mh_count = render_mihomo_ip_text(cidrs)
+        if mh_count > 0:
+            src_txt = inter_dir / "mihomo" / "ip" / f"{name}.txt"
+            src_txt.parent.mkdir(parents=True, exist_ok=True)
+            src_txt.write_text(mh_content, encoding="utf-8", newline="\n")
+            if has_mihomo:
+                rel = f"ip/{name}.mrs"
+                out = dist_dir / "mihomo" / rel
+                out.parent.mkdir(parents=True, exist_ok=True)
+                run_cmd(
+                    [mihomo_bin, "convert-ruleset", "ipcidr", "text", str(src_txt), str(out)]
+                )
+                platform_items["mihomo"].append((rel, mh_count))
+
     # 为有产物的平台生成分支 README.md
     built_platforms: Dict[str, dict] = {}
     for platform in ALL_PLATFORMS:
@@ -411,6 +495,7 @@ def build_all(
         "upstream_repo": upstream_cfg["repo"],
         "upstream_sha": upstream_sha,
         "rule_count": len(canonical_rules),
+        "ip_rule_count": len(canonical_ips),
         "platforms": built_platforms,
     }
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -473,6 +558,23 @@ def parse_args() -> argparse.Namespace:
         default=os.environ.get("MIHOMO_BIN", "mihomo"),
         help="mihomo 可执行文件名或路径",
     )
+    parser.add_argument(
+        "--ip-config",
+        type=Path,
+        default=REPO_ROOT / "config" / "ip-rules.json",
+        help="IP 规则配置文件路径",
+    )
+    parser.add_argument(
+        "--custom-ip-dir",
+        type=Path,
+        default=REPO_ROOT / "sources" / "custom" / "ip",
+        help="自维护 IP CIDR 规则目录",
+    )
+    parser.add_argument(
+        "--skip-ip",
+        action="store_true",
+        help="跳过 IP 规则拉取与构建",
+    )
     return parser.parse_args()
 
 
@@ -487,6 +589,8 @@ def main() -> int:
         compile_binary=args.compile_binary,
         singbox_bin=args.singbox_bin,
         mihomo_bin=args.mihomo_bin,
+        ip_config_path=None if args.skip_ip else args.ip_config,
+        custom_ip_dir=None if args.skip_ip else args.custom_ip_dir,
     )
     print(json.dumps(manifest, ensure_ascii=False, indent=2))
     return 0

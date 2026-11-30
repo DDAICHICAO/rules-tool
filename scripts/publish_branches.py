@@ -43,16 +43,17 @@ def run_git(args: List[str], cwd: Path, check: bool = True) -> subprocess.Comple
 
 
 def hash_rule_tree(root: Path) -> Dict[str, str]:
-    """计算目录下所有规则文件（排除 .git 与 README.md）的 SHA256 映射。"""
+    """计算目录下所有规则文件（domain/ 与 ip/，排除 .git 与 README.md）的 SHA256 映射。"""
     hashes: Dict[str, str] = {}
-    domain_dir = root / "domain"
-    if not domain_dir.is_dir():
-        return hashes
-    for file_path in sorted(domain_dir.rglob("*")):
-        if not file_path.is_file():
+    for sub in ("domain", "ip"):
+        sub_dir = root / sub
+        if not sub_dir.is_dir():
             continue
-        rel = file_path.relative_to(root).as_posix()
-        hashes[rel] = hashlib.sha256(file_path.read_bytes()).hexdigest()
+        for file_path in sorted(sub_dir.rglob("*")):
+            if not file_path.is_file():
+                continue
+            rel = file_path.relative_to(root).as_posix()
+            hashes[rel] = hashlib.sha256(file_path.read_bytes()).hexdigest()
     return hashes
 
 

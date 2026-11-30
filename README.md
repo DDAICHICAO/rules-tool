@@ -23,7 +23,7 @@
 订阅地址格式：
 
 ```text
-https://raw.githubusercontent.com/DDAICHICAO/rules-tool/{分支}/domain/{名称}.{后缀}
+https://raw.githubusercontent.com/DDAICHICAO/rules-tool/{分支}/{domain|ip}/{名称}.{后缀}
 ```
 
 - 各产物分支根目录下的 `README.md` 均自动生成完整的**产物清单**与实时条目数。
@@ -106,6 +106,9 @@ rule-providers:
 | `domain/category-ai-chat-!cn` | 境外主流 AI 对话服务域名合集 | 代理 |
 | `domain/category-ads-all` | 常见广告与追踪域名合集 | 拒绝 |
 | `domain/private` | 局域网与保留域名 | 直连 |
+| `ip/cn` | 中国大陆 IPv4 / IPv6 地址段（聚合 `china-operator-ip`、`17mon`、`chnroutes2`） | 直连 |
+| `ip/private` | 局域网与保留地址段 | 直连 |
+| `ip/apple`、`ip/google`、`ip/telegram` | 对应服务的 ASN 路由地址段（来源 `iptoasn`） | 按需分流 |
 
 > **分流顺序提示**：带有 `@cn` 后缀的直连子集必须排列在对应代理规则之前，否则会被代理规则提前匹配。
 
@@ -122,9 +125,12 @@ GitHub Actions 工作流（[`.github/workflows/sync-rules.yml`](.github/workflow
 
 ```text
 .github/workflows/sync-rules.yml   定时同步、构建与分支发布工作流
-config/rules.json                  需要同步与合并的上游规则清单及健康阈值
+config/rules.json                  需要同步与合并的上游域名规则清单及健康阈值
+config/ip-rules.json               IP 上游数据源、ASN 列表与 CIDR 规则配置
 sources/custom/domain/             可选的自维护域名规则（Surge 经典格式 .list）
+sources/custom/ip/                 可选的自维护 IP CIDR 规则（.txt / .list）
 scripts/v2fly_parser.py            v2fly/domain-list-community 完整语法递归解析器
+scripts/ip_builder.py              IP CIDR 拉取、ASN 提取、聚合去重与渲染模块
 scripts/build_rules.py             上游拉取、规范化、多客户端构建脚本
 scripts/publish_branches.py        产物分支差异检测与自动推送脚本
 tests/test_v2fly_parser.py         单元测试

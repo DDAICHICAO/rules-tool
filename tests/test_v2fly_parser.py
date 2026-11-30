@@ -20,6 +20,15 @@ from build_rules import (  # noqa: E402
     render_singbox_source,
     render_surge,
 )
+from ip_builder import (  # noqa: E402
+    collapse_cidrs,
+    parse_cidr_lines,
+    render_egern_ip,
+    render_mihomo_ip_text,
+    render_quanx_ip,
+    render_singbox_ip_source,
+    render_surge_ip,
+)
 from v2fly_parser import V2FlyDataParser, parse_custom_surge_file  # noqa: E402
 
 
@@ -159,6 +168,42 @@ class TestV2FlyParserAndBuilder(unittest.TestCase):
         )
         self.assertIn("DOMAIN,custom.example.com", surge_content)
         self.assertIn("DOMAIN-SUFFIX,mycustom.dev", surge_content)
+
+    def test_ip_collapse_and_renderers(self) -> None:
+        v4, v6 = parse_cidr_lines(
+            [
+                "192.168.0.0/25",
+                "192.168.0.128/25",
+                "IP-CIDR,10.0.0.0/8,no-resolve",
+                "IP-CIDR6,fc00::/7,no-resolve",
+                "# 注释",
+            ]
+        )
+        collapsed = collapse_cidrs(v4, v6)
+        self.assertEqual(collapsed["ipv4"], ["10.0.0.0/8", "192.168.0.0/24"])
+        self.assertEqual(collapsed["ipv6"], ["fc00::/7"])
+
+        surge_txt, surge_cnt = render_surge_ip(collapsed)
+        self.assertEqual(surge_cnt, 3)
+        self.assertIn("IP-CIDR,192.168.0.0/24,no-resolve", surge_txt)
+        self.assertIn("IP-CIDR6,fc00::/7,no-resolve", surge_txt)
+
+        qx_txt, qx_cnt = render_quanx_ip("private", collapsed)
+        self.assertEqual(qx_cnt, 3)
+        self.assertIn("IP6-CIDR,fc00::/7,private", qx_txt)
+
+        eg_txt, eg_cnt = render_egern_ip(collapsed)
+        self.assertEqual(eg_cnt, 3)
+        self.assertIn("no_resolve: true", eg_txt)
+        self.assertIn("ip_cidr6_set:", eg_txt)
+
+        sb_obj, sb_cnt = render_singbox_ip_source(collapsed)
+        self.assertEqual(sb_cnt, 3)
+        self.assertEqual(sb_obj["rules"][0]["ip_cidr"], ["10.0.0.0/8", "192.168.0.0/24", "fc00::/7"])
+
+        mh_txt, mh_cnt = render_mihomo_ip_text(collapsed)
+        self.assertEqual(mh_cnt, 3)
+        self.assertEqual(mh_txt.splitlines(), ["10.0.0.0/8", "192.168.0.0/24", "fc00::/7"])
 
 
 if __name__ == "__main__":

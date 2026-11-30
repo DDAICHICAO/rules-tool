@@ -1,0 +1,94 @@
+{
+  "upstreams": {
+    "gaoyifan-cn-ipv4": {
+      "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt",
+      "kind": "cidr-text",
+      "min_entries": 3000
+    },
+    "gaoyifan-cn-ipv6": {
+      "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt",
+      "kind": "cidr-text",
+      "min_entries": 1500
+    },
+    "cn-17mon-ipv4": {
+      "url": "https://raw.githubusercontent.com/17mon/china_ip_list/master/china_ip_list.txt",
+      "kind": "cidr-text",
+      "min_entries": 5000
+    },
+    "chnroutes-bgp-ipv4": {
+      "url": "https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt",
+      "kind": "cidr-text",
+      "min_entries": 3000
+    },
+    "iptoasn-ipv4": {
+      "url": "https://iptoasn.com/data/ip2asn-v4-u32.tsv.gz",
+      "kind": "iptoasn-v4"
+    },
+    "iptoasn-ipv6": {
+      "url": "https://iptoasn.com/data/ip2asn-v6.tsv.gz",
+      "kind": "iptoasn-v6"
+    }
+  },
+  "rules": [
+    {
+      "name": "cn",
+      "description": "中国大陆 IPv4 / IPv6 地址段",
+      "sources": [
+        "gaoyifan-cn-ipv4",
+        "gaoyifan-cn-ipv6",
+        "cn-17mon-ipv4",
+        "chnroutes-bgp-ipv4"
+      ],
+      "min_entries": 5000
+    },
+    {
+      "name": "private",
+      "description": "局域网与保留地址段",
+      "static_cidrs": [
+        "0.0.0.0/8",
+        "10.0.0.0/8",
+        "100.64.0.0/10",
+        "127.0.0.0/8",
+        "169.254.0.0/16",
+        "172.16.0.0/12",
+        "192.0.0.0/24",
+        "192.0.2.0/24",
+        "192.88.99.0/24",
+        "192.168.0.0/16",
+        "198.18.0.0/15",
+        "198.51.100.0/24",
+        "203.0.113.0/24",
+        "224.0.0.0/3",
+        "::/127",
+        "fc00::/7",
+        "fe80::/10",
+        "ff00::/8"
+      ],
+      "min_entries": 18
+    },
+    {
+      "name": "apple",
+      "description": "Apple ASN 路由地址段",
+      "asns": [714, 6185],
+      "min_entries": 10
+    },
+    {
+      "name": "google",
+      "description": "Google ASN 路由地址段",
+      "asns": [
+        15169, 151231, 139070, 139190, 13949, 43515, 41264, 40873,
+        396982, 396178, 395973, 394639, 394507, 394089, 36987, 36561,
+        36520, 36492, 36411, 36385, 36384, 36383, 36040, 36039,
+        33715, 32381, 26910, 26684, 22859, 22577, 214611, 214609,
+        209539, 209519, 209504, 19448, 19425, 16550, 6432, 55023, 45566
+      ],
+      "min_entries": 100
+    },
+    {
+      "name": "telegram",
+      "description": "Telegram ASN 路由地址段",
+      "asns": [62041, 62014, 59930, 44907, 211157],
+      "min_entries": 5
+    }
+  ]
+}
