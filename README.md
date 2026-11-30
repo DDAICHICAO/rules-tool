@@ -1,16 +1,17 @@
 # Surge 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，上游数据源为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5f39b26c07d3`）。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5f39b26c07d3`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.list`
-- **支持规则类型**：精确、后缀、关键词（不含正则）
-- **订阅地址格式**：`https://raw.githubusercontent.com/DDAICHICAO/rules-tool/surge/domain/{名称}.list`
+- **支持域名规则类型**：精确、后缀、关键词（不含正则）
+- **订阅地址格式**：`https://raw.githubusercontent.com/DDAICHICAO/rules-tool/surge/{domain|ip}/{名称}.list`
 
 ## 配置示例
 
 ```ini
 [Rule]
 RULE-SET,https://raw.githubusercontent.com/DDAICHICAO/rules-tool/surge/domain/cn.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/DDAICHICAO/rules-tool/surge/ip/cn.list,DIRECT
 RULE-SET,https://raw.githubusercontent.com/DDAICHICAO/rules-tool/surge/domain/geolocation-!cn.list,PROXY
 ```
 
@@ -60,6 +61,11 @@ RULE-SET,https://raw.githubusercontent.com/DDAICHICAO/rules-tool/surge/domain/ge
 | `domain/whatsapp.list` | 11 |
 | `domain/xai.list` | 5 |
 | `domain/youtube.list` | 178 |
+| `ip/apple.list` | 21 |
+| `ip/cn.list` | 10432 |
+| `ip/google.list` | 1067 |
+| `ip/private.list` | 18 |
+| `ip/telegram.list` | 12 |
 
 ## 许可与来源
 
