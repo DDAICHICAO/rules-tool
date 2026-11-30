@@ -1,0 +1,2 @@
+# Steam 游戏下载主力域名（确保国内 CDN 下载走直连，不消耗代理流量）
+DOMAIN-SUFFIX,steamcontent.com
