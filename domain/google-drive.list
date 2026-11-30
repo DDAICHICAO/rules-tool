@@ -1,0 +1,6 @@
+HOST-SUFFIX,docs.google.com,google-drive
+HOST-SUFFIX,drive.google.com,google-drive
+HOST-SUFFIX,googleusercontent.com,google-drive
+HOST,drive.usercontent.google.com,google-drive
+HOST,drivefrontend-pa.clients6.google.com,google-drive
+HOST,www.googleapis.com,google-drive
