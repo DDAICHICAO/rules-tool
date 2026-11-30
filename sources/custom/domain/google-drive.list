@@ -1,0 +1,7 @@
+# Google Drive 常用域名（v2fly 上游未单独拆分，自维护补充）
+DOMAIN-SUFFIX,drive.google.com
+DOMAIN-SUFFIX,docs.google.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN,www.googleapis.com
+DOMAIN,drivefrontend-pa.clients6.google.com
+DOMAIN,drive.usercontent.google.com

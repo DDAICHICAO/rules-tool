@@ -224,6 +224,111 @@
       "name": "youtube",
       "description": "YouTube 服务域名",
       "sources": ["youtube"]
+    },
+    {
+      "name": "perplexity",
+      "description": "Perplexity AI 服务域名",
+      "sources": ["perplexity"]
+    },
+    {
+      "name": "cursor",
+      "description": "Cursor AI 编辑器服务域名",
+      "sources": ["cursor"]
+    },
+    {
+      "name": "deepseek",
+      "description": "DeepSeek 服务域名",
+      "sources": ["deepseek"]
+    },
+    {
+      "name": "github-copilot",
+      "description": "GitHub Copilot 服务域名",
+      "sources": ["github-copilot"]
+    },
+    {
+      "name": "apple-tvplus",
+      "description": "Apple TV+ 服务域名",
+      "sources": ["apple-tvplus"]
+    },
+    {
+      "name": "twitch",
+      "description": "Twitch 直播平台域名",
+      "sources": ["twitch"]
+    },
+    {
+      "name": "hulu",
+      "description": "Hulu 流媒体域名",
+      "sources": ["hulu"]
+    },
+    {
+      "name": "dazn",
+      "description": "DAZN 体育流媒体域名",
+      "sources": ["dazn"]
+    },
+    {
+      "name": "dmm",
+      "description": "DMM 日本服务域名",
+      "sources": ["dmm"]
+    },
+    {
+      "name": "playstation",
+      "description": "PlayStation 服务域名",
+      "sources": ["playstation"]
+    },
+    {
+      "name": "xbox",
+      "description": "Xbox 服务域名",
+      "sources": ["xbox"]
+    },
+    {
+      "name": "nintendo",
+      "description": "Nintendo 任天堂服务域名",
+      "sources": ["nintendo"]
+    },
+    {
+      "name": "docker",
+      "description": "Docker 服务域名",
+      "sources": ["docker"]
+    },
+    {
+      "name": "npmjs",
+      "description": "npm 仓库与服务域名",
+      "sources": ["npmjs"]
+    },
+    {
+      "name": "binance",
+      "description": "Binance 币安服务域名",
+      "sources": ["binance"]
+    },
+    {
+      "name": "linkedin",
+      "description": "LinkedIn 领英服务域名",
+      "sources": ["linkedin"]
+    },
+    {
+      "name": "onedrive",
+      "description": "Microsoft OneDrive 云盘域名",
+      "sources": ["onedrive"]
+    },
+    {
+      "name": "dropbox",
+      "description": "Dropbox 云盘域名",
+      "sources": ["dropbox"]
+    },
+    {
+      "name": "mega",
+      "description": "MEGA 云盘域名",
+      "sources": ["mega"]
+    },
+    {
+      "name": "pikpak",
+      "description": "PikPak 云盘域名",
+      "sources": ["pikpak"]
+    },
+    {
+      "name": "category-pt",
+      "description": "Private Tracker (PT) 站点域名合集",
+      "sources": ["category-pt"]
     }
   ]
 }
