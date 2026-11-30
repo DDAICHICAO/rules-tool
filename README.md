@@ -1,10 +1,10 @@
 # mihomo 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，上游数据源为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5f39b26c07d3`）。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5f39b26c07d3`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.mrs`
-- **支持规则类型**：精确、后缀（不含关键词与通用正则）
-- **订阅地址格式**：`https://raw.githubusercontent.com/DDAICHICAO/rules-tool/mihomo/domain/{名称}.mrs`
+- **支持域名规则类型**：精确、后缀（不含关键词与通用正则）
+- **订阅地址格式**：`https://raw.githubusercontent.com/DDAICHICAO/rules-tool/mihomo/{domain|ip}/{名称}.mrs`
 
 ## 配置示例
 
@@ -15,6 +15,12 @@ rule-providers:
     behavior: domain
     format: mrs
     url: https://raw.githubusercontent.com/DDAICHICAO/rules-tool/mihomo/domain/cn.mrs
+    interval: 86400
+  cn-ip:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: https://raw.githubusercontent.com/DDAICHICAO/rules-tool/mihomo/ip/cn.mrs
     interval: 86400
 ```
 
@@ -64,6 +70,11 @@ rule-providers:
 | `domain/whatsapp.mrs` | 11 |
 | `domain/xai.mrs` | 5 |
 | `domain/youtube.mrs` | 178 |
+| `ip/apple.mrs` | 21 |
+| `ip/cn.mrs` | 10432 |
+| `ip/google.mrs` | 1067 |
+| `ip/private.mrs` | 18 |
+| `ip/telegram.mrs` | 12 |
 
 ## 许可与来源
 
