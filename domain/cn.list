@@ -1738,6 +1738,9 @@ HOST-SUFFIX,chatdrama.net,cn
 HOST-SUFFIX,chatglm.cn,cn
 HOST-SUFFIX,chatqidian.cn,cn
 HOST-SUFFIX,chatqidian.net,cn
+HOST-SUFFIX,chatterfly.cn,cn
+HOST-SUFFIX,chatterfly.tencent.com,cn
+HOST-SUFFIX,chatterflycdn.com,cn
 HOST-SUFFIX,chattext.cn,cn
 HOST-SUFFIX,chatwrite.net,cn
 HOST-SUFFIX,chatxiaoxiang.com,cn
@@ -3254,6 +3257,7 @@ HOST-SUFFIX,gitcode.net,cn
 HOST-SUFFIX,gitdrone.cn,cn
 HOST-SUFFIX,gitee.com,cn
 HOST-SUFFIX,gitee.io,cn
+HOST-SUFFIX,giteeusercontent.com,cn
 HOST-SUFFIX,gitv.cn,cn
 HOST-SUFFIX,gitv.tv,cn
 HOST-SUFFIX,gjgbdszt.cn,cn

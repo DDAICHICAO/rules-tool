@@ -1287,6 +1287,7 @@ HOST-SUFFIX,alibabacloud.com.hk,geolocation-!cn
 HOST-SUFFIX,alibabacloud.com.my,geolocation-!cn
 HOST-SUFFIX,alibabacloud.com.sg,geolocation-!cn
 HOST-SUFFIX,alibabacloud.com.tw,geolocation-!cn
+HOST-SUFFIX,alibabacloudsso.com,geolocation-!cn
 HOST-SUFFIX,alicloud.com,geolocation-!cn
 HOST-SUFFIX,alienware.ae,geolocation-!cn
 HOST-SUFFIX,alienware.at,geolocation-!cn

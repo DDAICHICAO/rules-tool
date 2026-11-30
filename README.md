@@ -1,6 +1,6 @@
 # Quantumult X 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`bfd9b4bf3f68`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`cca061b259b3`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.list`
 - **支持域名规则类型**：精确、后缀、关键词（不含正则）
@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/DDAICHICAO/rules-tool/quanx/ip/cn.list, tag=CN
 | `domain/category-ai-chat-!cn.list` | 219 |
 | `domain/category-pt.list` | 127 |
 | `domain/cloudflare.list` | 76 |
-| `domain/cn.list` | 8567 |
+| `domain/cn.list` | 8571 |
 | `domain/cursor.list` | 5 |
 | `domain/dazn.list` | 8 |
 | `domain/deepseek.list` | 2 |
@@ -41,7 +41,7 @@ https://raw.githubusercontent.com/DDAICHICAO/rules-tool/quanx/ip/cn.list, tag=CN
 | `domain/dropbox.list` | 25 |
 | `domain/epicgames.list` | 30 |
 | `domain/facebook.list` | 397 |
-| `domain/geolocation-!cn.list` | 25902 |
+| `domain/geolocation-!cn.list` | 25903 |
 | `domain/geolocation-!cn@cn.list` | 1120 |
 | `domain/github-copilot.list` | 7 |
 | `domain/github.list` | 66 |
