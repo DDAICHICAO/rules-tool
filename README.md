@@ -1,6 +1,6 @@
 # mihomo 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5f39b26c07d3`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`bfd9b4bf3f68`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.mrs`
 - **支持域名规则类型**：精确、后缀（不含关键词与通用正则）
@@ -40,7 +40,7 @@ rule-providers:
 | `domain/category-ai-chat-!cn.mrs` | 219 |
 | `domain/category-pt.mrs` | 127 |
 | `domain/cloudflare.mrs` | 76 |
-| `domain/cn.mrs` | 8568 |
+| `domain/cn.mrs` | 8567 |
 | `domain/cursor.mrs` | 5 |
 | `domain/dazn.mrs` | 8 |
 | `domain/deepseek.mrs` | 2 |
@@ -83,7 +83,7 @@ rule-providers:
 | `domain/speedtest.mrs` | 20 |
 | `domain/spotify.mrs` | 28 |
 | `domain/steam.mrs` | 61 |
-| `domain/steam@cn.mrs` | 17 |
+| `domain/steam@cn.mrs` | 18 |
 | `domain/telegram.mrs` | 21 |
 | `domain/tiktok.mrs` | 40 |
 | `domain/twitch.mrs` | 35 |
@@ -93,7 +93,7 @@ rule-providers:
 | `domain/xbox.mrs` | 42 |
 | `domain/youtube.mrs` | 178 |
 | `ip/apple.mrs` | 21 |
-| `ip/cn.mrs` | 10432 |
+| `ip/cn.mrs` | 10424 |
 | `ip/google.mrs` | 1067 |
 | `ip/private.mrs` | 18 |
 | `ip/telegram.mrs` | 12 |
