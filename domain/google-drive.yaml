@@ -1,0 +1,9 @@
+domain_set:
+  - 'drive.usercontent.google.com'
+  - 'drivefrontend-pa.clients6.google.com'
+  - 'www.googleapis.com'
+
+domain_suffix_set:
+  - 'docs.google.com'
+  - 'drive.google.com'
+  - 'googleusercontent.com'
