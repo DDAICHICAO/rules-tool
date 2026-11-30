@@ -1,6 +1,6 @@
 # sing-box 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5f39b26c07d3`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`bfd9b4bf3f68`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.srs`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -35,7 +35,7 @@
 | `domain/category-ai-chat-!cn.srs` | 220 |
 | `domain/category-pt.srs` | 127 |
 | `domain/cloudflare.srs` | 76 |
-| `domain/cn.srs` | 8571 |
+| `domain/cn.srs` | 8570 |
 | `domain/cursor.srs` | 5 |
 | `domain/dazn.srs` | 8 |
 | `domain/deepseek.srs` | 2 |
@@ -78,7 +78,7 @@
 | `domain/speedtest.srs` | 21 |
 | `domain/spotify.srs` | 28 |
 | `domain/steam.srs` | 61 |
-| `domain/steam@cn.srs` | 17 |
+| `domain/steam@cn.srs` | 18 |
 | `domain/telegram.srs` | 21 |
 | `domain/tiktok.srs` | 40 |
 | `domain/twitch.srs` | 35 |
@@ -88,7 +88,7 @@
 | `domain/xbox.srs` | 42 |
 | `domain/youtube.srs` | 178 |
 | `ip/apple.srs` | 21 |
-| `ip/cn.srs` | 10432 |
+| `ip/cn.srs` | 10424 |
 | `ip/google.srs` | 1067 |
 | `ip/private.srs` | 18 |
 | `ip/telegram.srs` | 12 |
