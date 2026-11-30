@@ -1,6 +1,6 @@
 # sing-box 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`bfd9b4bf3f68`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`cca061b259b3`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.srs`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -35,7 +35,7 @@
 | `domain/category-ai-chat-!cn.srs` | 220 |
 | `domain/category-pt.srs` | 127 |
 | `domain/cloudflare.srs` | 76 |
-| `domain/cn.srs` | 8570 |
+| `domain/cn.srs` | 8574 |
 | `domain/cursor.srs` | 5 |
 | `domain/dazn.srs` | 8 |
 | `domain/deepseek.srs` | 2 |
@@ -46,7 +46,7 @@
 | `domain/dropbox.srs` | 25 |
 | `domain/epicgames.srs` | 33 |
 | `domain/facebook.srs` | 397 |
-| `domain/geolocation-!cn.srs` | 26060 |
+| `domain/geolocation-!cn.srs` | 26061 |
 | `domain/geolocation-!cn@cn.srs` | 1127 |
 | `domain/github-copilot.srs` | 7 |
 | `domain/github.srs` | 66 |
