@@ -1,0 +1,145 @@
+name: Sync Rules
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/**'
+      - 'config/**'
+      - 'scripts/**'
+      - 'sources/**'
+      - 'tests/**'
+  pull_request:
+    paths:
+      - '.github/workflows/**'
+      - 'config/**'
+      - 'scripts/**'
+      - 'sources/**'
+      - 'tests/**'
+  schedule:
+    # 每 6 小时自动检查 v2fly/domain-list-community 更新（无规则变更时自动跳过推送）
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: '是否推送构建产物到各客户端分支'
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-rules-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Install sing-box and mihomo compilers
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import gzip
+          import json
+          import os
+          import re
+          import shutil
+          import stat
+          import tarfile
+          import urllib.request
+          from pathlib import Path
+
+          headers = {
+              "User-Agent": "rules-tool-ci",
+              "Accept": "application/vnd.github+json",
+          }
+          token = os.environ.get("GH_TOKEN")
+          if token:
+              headers["Authorization"] = f"Bearer {token}"
+
+          def fetch_json(url: str) -> dict:
+              req = urllib.request.Request(url, headers=headers)
+              with urllib.request.urlopen(req, timeout=60) as resp:
+                  return json.loads(resp.read().decode("utf-8"))
+
+          def download_file(url: str, dest: Path) -> None:
+              req = urllib.request.Request(url, headers={"User-Agent": "rules-tool-ci"})
+              with urllib.request.urlopen(req, timeout=180) as resp, dest.open("wb") as fp:
+                  shutil.copyfileobj(resp, fp)
+
+          bin_dir = Path("/usr/local/bin")
+          tmp_dir = Path("/tmp/rule-compilers")
+          tmp_dir.mkdir(parents=True, exist_ok=True)
+
+          # 1. 安装 sing-box
+          sb_rel = fetch_json("https://api.github.com/repos/SagerNet/sing-box/releases/latest")
+          sb_asset = next(
+              a for a in sb_rel["assets"]
+              if re.fullmatch(r"sing-box-[^/]+-linux-amd64\.tar\.gz", a["name"])
+          )
+          sb_tar = tmp_dir / sb_asset["name"]
+          download_file(sb_asset["browser_download_url"], sb_tar)
+          with tarfile.open(sb_tar, "r:gz") as tf:
+              member = next(m for m in tf.getmembers() if m.name.endswith("/sing-box"))
+              with tf.extractfile(member) as src, (bin_dir / "sing-box").open("wb") as dst:
+                  shutil.copyfileobj(src, dst)
+          os.chmod(bin_dir / "sing-box", 0o755)
+          print(f"已安装 sing-box: {sb_rel['tag_name']}")
+
+          # 2. 安装 mihomo
+          mh_rel = fetch_json("https://api.github.com/repos/MetaCubeX/mihomo/releases/latest")
+          mh_assets = mh_rel["assets"]
+          mh_asset = next(
+              (
+                  a for a in mh_assets
+                  if re.fullmatch(r"mihomo-linux-amd64-compatible-v[^/]+\.gz", a["name"])
+              ),
+              None,
+          ) or next(
+              a for a in mh_assets
+              if re.fullmatch(r"mihomo-linux-amd64-v[^/]+\.gz", a["name"])
+          )
+          mh_gz = tmp_dir / mh_asset["name"]
+          download_file(mh_asset["browser_download_url"], mh_gz)
+          with gzip.open(mh_gz, "rb") as src, (bin_dir / "mihomo").open("wb") as dst:
+              shutil.copyfileobj(src, dst)
+          os.chmod(bin_dir / "mihomo", 0o755)
+          print(f"已安装 mihomo: {mh_rel['tag_name']}")
+          PY
+          sing-box version
+          mihomo -v
+
+      - name: Sync v2fly/domain-list-community and build rules
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          python3 scripts/build_rules.py --compile-binary
+
+      - name: Publish client branches
+        if: >-
+          (github.event_name == 'push' && github.ref == 'refs/heads/main') ||
+          github.event_name == 'schedule' ||
+          (github.event_name == 'workflow_dispatch' && inputs.publish)
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_TOKEN: ${{ secrets.RULES_AUTOMATION_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/publish_branches.py --output .output

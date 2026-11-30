@@ -1,0 +1,229 @@
+{
+  "upstream": {
+    "repo": "https://github.com/v2fly/domain-list-community.git",
+    "branch": "master"
+  },
+  "default_min_entries": 1,
+  "rules": [
+    {
+      "name": "cn",
+      "description": "中国大陆域名（合并 tld-cn 与 geolocation-cn）",
+      "sources": ["tld-cn", "geolocation-cn"],
+      "min_entries": 1000
+    },
+    {
+      "name": "geolocation-!cn",
+      "description": "境外常用域名合集",
+      "sources": ["geolocation-!cn"],
+      "min_entries": 5000
+    },
+    {
+      "name": "geolocation-!cn@cn",
+      "description": "境外服务在中国大陆可直连的域名",
+      "sources": ["geolocation-!cn@cn"],
+      "min_entries": 100
+    },
+    {
+      "name": "private",
+      "description": "局域网与保留域名",
+      "sources": ["private"],
+      "min_entries": 20
+    },
+    {
+      "name": "category-ai-chat-!cn",
+      "description": "境外主流 AI 对话服务域名合集",
+      "sources": ["category-ai-chat-!cn"],
+      "min_entries": 50
+    },
+    {
+      "name": "category-ads-all",
+      "description": "常见广告与追踪域名合集",
+      "sources": ["category-ads-all"],
+      "min_entries": 500
+    },
+    {
+      "name": "anthropic",
+      "description": "Anthropic / Claude 服务域名",
+      "sources": ["anthropic"]
+    },
+    {
+      "name": "apple",
+      "description": "Apple 服务域名",
+      "sources": ["apple"],
+      "min_entries": 100
+    },
+    {
+      "name": "apple@cn",
+      "description": "Apple 在中国大陆可直连的域名",
+      "sources": ["apple@cn"],
+      "min_entries": 50
+    },
+    {
+      "name": "apple-intelligence",
+      "description": "Apple Intelligence 服务域名",
+      "sources": ["apple-intelligence"]
+    },
+    {
+      "name": "bahamut",
+      "description": "巴哈姆特域名",
+      "sources": ["bahamut"]
+    },
+    {
+      "name": "bilibili",
+      "description": "哔哩哔哩域名",
+      "sources": ["bilibili"]
+    },
+    {
+      "name": "cloudflare",
+      "description": "Cloudflare 服务域名",
+      "sources": ["cloudflare"]
+    },
+    {
+      "name": "discord",
+      "description": "Discord 服务域名",
+      "sources": ["discord"]
+    },
+    {
+      "name": "disney",
+      "description": "Disney+ 等服务域名",
+      "sources": ["disney"]
+    },
+    {
+      "name": "epicgames",
+      "description": "Epic Games 服务域名",
+      "sources": ["epicgames"]
+    },
+    {
+      "name": "facebook",
+      "description": "Facebook / Meta 服务域名",
+      "sources": ["facebook"]
+    },
+    {
+      "name": "github",
+      "description": "GitHub 服务域名",
+      "sources": ["github"]
+    },
+    {
+      "name": "google",
+      "description": "Google 服务域名",
+      "sources": ["google"],
+      "min_entries": 100
+    },
+    {
+      "name": "google@cn",
+      "description": "Google 在中国大陆可直连的域名",
+      "sources": ["google@cn"]
+    },
+    {
+      "name": "google-gemini",
+      "description": "Google Gemini 服务域名",
+      "sources": ["google-gemini"]
+    },
+    {
+      "name": "hbo",
+      "description": "HBO / Max 服务域名",
+      "sources": ["hbo"]
+    },
+    {
+      "name": "icloud",
+      "description": "iCloud 服务域名",
+      "sources": ["icloud"]
+    },
+    {
+      "name": "instagram",
+      "description": "Instagram 服务域名",
+      "sources": ["instagram"]
+    },
+    {
+      "name": "microsoft",
+      "description": "Microsoft 服务域名",
+      "sources": ["microsoft"],
+      "min_entries": 100
+    },
+    {
+      "name": "microsoft@cn",
+      "description": "Microsoft 在中国大陆可直连的域名",
+      "sources": ["microsoft@cn"]
+    },
+    {
+      "name": "netflix",
+      "description": "Netflix 服务域名",
+      "sources": ["netflix"]
+    },
+    {
+      "name": "openai",
+      "description": "OpenAI / ChatGPT 服务域名",
+      "sources": ["openai"]
+    },
+    {
+      "name": "oracle",
+      "description": "Oracle 服务域名",
+      "sources": ["oracle"]
+    },
+    {
+      "name": "paypal",
+      "description": "PayPal 服务域名",
+      "sources": ["paypal"]
+    },
+    {
+      "name": "primevideo",
+      "description": "Amazon Prime Video 域名",
+      "sources": ["primevideo"]
+    },
+    {
+      "name": "reddit",
+      "description": "Reddit 服务域名",
+      "sources": ["reddit"]
+    },
+    {
+      "name": "speedtest",
+      "description": "Ookla Speedtest 服务域名",
+      "sources": ["ookla-speedtest"]
+    },
+    {
+      "name": "spotify",
+      "description": "Spotify 服务域名",
+      "sources": ["spotify"]
+    },
+    {
+      "name": "steam",
+      "description": "Steam 服务域名",
+      "sources": ["steam"]
+    },
+    {
+      "name": "steam@cn",
+      "description": "Steam 在中国大陆可直连的域名",
+      "sources": ["steam@cn"]
+    },
+    {
+      "name": "telegram",
+      "description": "Telegram 服务域名",
+      "sources": ["telegram"]
+    },
+    {
+      "name": "tiktok",
+      "description": "TikTok 服务域名",
+      "sources": ["tiktok"]
+    },
+    {
+      "name": "twitter",
+      "description": "X / Twitter 服务域名",
+      "sources": ["twitter"]
+    },
+    {
+      "name": "whatsapp",
+      "description": "WhatsApp 服务域名",
+      "sources": ["whatsapp"]
+    },
+    {
+      "name": "xai",
+      "description": "xAI / Grok 服务域名",
+      "sources": ["xai"]
+    },
+    {
+      "name": "youtube",
+      "description": "YouTube 服务域名",
+      "sources": ["youtube"]
+    }
+  ]
+}
