@@ -1,6 +1,6 @@
 # mihomo 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`cca061b259b3`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`929dd312c562`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.mrs`
 - **支持域名规则类型**：精确、后缀（不含关键词与通用正则）
@@ -31,7 +31,7 @@ rule-providers:
 | `domain/anthropic.mrs` | 21 |
 | `domain/apple-intelligence.mrs` | 5 |
 | `domain/apple-tvplus.mrs` | 8 |
-| `domain/apple.mrs` | 1701 |
+| `domain/apple.mrs` | 1706 |
 | `domain/apple@cn.mrs` | 302 |
 | `domain/bahamut.mrs` | 5 |
 | `domain/bilibili.mrs` | 53 |
@@ -51,7 +51,7 @@ rule-providers:
 | `domain/dropbox.mrs` | 25 |
 | `domain/epicgames.mrs` | 30 |
 | `domain/facebook.mrs` | 397 |
-| `domain/geolocation-!cn.mrs` | 25903 |
+| `domain/geolocation-!cn.mrs` | 25908 |
 | `domain/geolocation-!cn@cn.mrs` | 1120 |
 | `domain/github-copilot.mrs` | 7 |
 | `domain/github.mrs` | 66 |
@@ -61,7 +61,7 @@ rule-providers:
 | `domain/google@cn.mrs` | 124 |
 | `domain/hbo.mrs` | 65 |
 | `domain/hulu.mrs` | 48 |
-| `domain/icloud.mrs` | 55 |
+| `domain/icloud.mrs` | 56 |
 | `domain/instagram.mrs` | 74 |
 | `domain/linkedin.mrs` | 12 |
 | `domain/mega.mrs` | 7 |
@@ -93,7 +93,7 @@ rule-providers:
 | `domain/xbox.mrs` | 42 |
 | `domain/youtube.mrs` | 178 |
 | `ip/apple.mrs` | 21 |
-| `ip/cn.mrs` | 10424 |
+| `ip/cn.mrs` | 10421 |
 | `ip/google.mrs` | 1067 |
 | `ip/private.mrs` | 18 |
 | `ip/telegram.mrs` | 12 |
