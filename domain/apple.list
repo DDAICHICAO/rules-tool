@@ -92,6 +92,7 @@ HOST-SUFFIX,apple-store.cn,apple
 HOST-SUFFIX,apple-store.net,apple
 HOST-SUFFIX,apple-store.wang,apple
 HOST-SUFFIX,apple-studies.com,apple
+HOST-SUFFIX,apple-support.akadns.net,apple
 HOST-SUFFIX,apple-usa.net,apple
 HOST-SUFFIX,apple-watch.com.ru,apple
 HOST-SUFFIX,apple.ae,apple
@@ -115,6 +116,7 @@ HOST-SUFFIX,apple.co.th,apple
 HOST-SUFFIX,apple.co.uk,apple
 HOST-SUFFIX,apple.com,apple
 HOST-SUFFIX,apple.com.af,apple
+HOST-SUFFIX,apple.com.akadns.net,apple
 HOST-SUFFIX,apple.com.au,apple
 HOST-SUFFIX,apple.com.bo,apple
 HOST-SUFFIX,apple.com.br,apple
@@ -122,6 +124,7 @@ HOST-SUFFIX,apple.com.cn,apple
 HOST-SUFFIX,apple.com.co,apple
 HOST-SUFFIX,apple.com.de,apple
 HOST-SUFFIX,apple.com.do,apple
+HOST-SUFFIX,apple.com.edgekey.net,apple
 HOST-SUFFIX,apple.com.gr,apple
 HOST-SUFFIX,apple.com.gy,apple
 HOST-SUFFIX,apple.com.jm,apple
@@ -724,6 +727,7 @@ HOST-SUFFIX,casquemonsterbeatsbydre2013.com,apple
 HOST-SUFFIX,casquesbeatsaudio.com,apple
 HOST-SUFFIX,catalina.hk,apple
 HOST-SUFFIX,cdn-apple.com,apple
+HOST-SUFFIX,cdn-apple.com.akadns.net,apple
 HOST-SUFFIX,cheap-beats-by-dre.net,apple
 HOST-SUFFIX,cheap-beatsbydre.com,apple
 HOST-SUFFIX,cheapbagshoes.com,apple
@@ -950,7 +954,9 @@ HOST-SUFFIX,icloud-isupport.com,apple
 HOST-SUFFIX,icloud-sandbox.com,apple
 HOST-SUFFIX,icloud.ch,apple
 HOST-SUFFIX,icloud.com,apple
+HOST-SUFFIX,icloud.com.akadns.net,apple
 HOST-SUFFIX,icloud.com.cn,apple
+HOST-SUFFIX,icloud.com.edgekey.net,apple
 HOST-SUFFIX,icloud.de,apple
 HOST-SUFFIX,icloud.ee,apple
 HOST-SUFFIX,icloud.fi,apple
@@ -1179,6 +1185,7 @@ HOST-SUFFIX,livephotos.tv,apple
 HOST-SUFFIX,lojaiphone.com.br,apple
 HOST-SUFFIX,lovebeatsdr.com,apple
 HOST-SUFFIX,lovemarca.com,apple
+HOST-SUFFIX,ls-apple.com.akadns.net,apple
 HOST-SUFFIX,mac-mini.com,apple
 HOST-SUFFIX,mac.com,apple
 HOST-SUFFIX,mac.com.au,apple
@@ -1330,6 +1337,7 @@ HOST-SUFFIX,onlineapplestore.com,apple
 HOST-SUFFIX,onlinemonsterbeatsonsale.com,apple
 HOST-SUFFIX,onlyiphone5case.com,apple
 HOST-SUFFIX,onsalekey.com,apple
+HOST-SUFFIX,origin-apple.com.akadns.net,apple
 HOST-SUFFIX,oscdn.apple.com,apple
 HOST-SUFFIX,osrecovery.apple.com,apple
 HOST-SUFFIX,outletbeatsshop.com,apple
@@ -1345,6 +1353,7 @@ HOST-SUFFIX,powerbook.eu,apple
 HOST-SUFFIX,promonsterbeatsbydre.com,apple
 HOST-SUFFIX,prostudiobeatscybersale.com,apple
 HOST-SUFFIX,pullstring.net,apple
+HOST-SUFFIX,push-apple.com.akadns.net,apple
 HOST-SUFFIX,quatrowireless.com,apple
 HOST-SUFFIX,quicktime.cc,apple
 HOST-SUFFIX,quicktime.com,apple
@@ -1468,7 +1477,6 @@ HOST,app-site-association.cdn-apple.com,apple
 HOST,appldnld.apple.com,apple
 HOST,appldnld.g.aaplimg.com,apple
 HOST,apple-tv-plus-press.apple.com,apple
-HOST,apple.com.akadns.net,apple
 HOST,appleid.cdn-apple.com,apple
 HOST,appleworldwidedeveloper.hb-api.omtrdc.net,apple
 HOST,appleworldwidedeveloper.sc.omtrdc.net,apple
@@ -1513,7 +1521,6 @@ HOST,clientflow.apple.com.akadns.net,apple
 HOST,cma.itunes.apple.com,apple
 HOST,cn-smp-paymentservices.apple.com,apple
 HOST,communities.apple.com,apple
-HOST,configuration-lb.ls-apple.com.akadns.net,apple
 HOST,configuration.apple.com,apple
 HOST,configuration.apple.com.akadns.net,apple
 HOST,configuration.ls.apple.com,apple
@@ -1629,7 +1636,6 @@ HOST,podcasts.itunes.apple.com,apple
 HOST,probe.siri.apple.com,apple
 HOST,prod-support.apple-support.akadns.net,apple
 HOST,publicassets.cdn-apple.com,apple
-HOST,push-apple.com.akadns.net,apple
 HOST,radio.itunes.apple.com,apple
 HOST,s.mzstatic.com,apple
 HOST,s1.mzstatic.com,apple
@@ -1694,7 +1700,6 @@ HOST,weather-data.apple.com.akadns.net,apple
 HOST,weather-map.apple.com,apple
 HOST,weather-map2.apple.com,apple
 HOST,weatherkit.apple.com,apple
-HOST,www-cdn.icloud.com.akadns.net,apple
 HOST,www.apple.com,apple
 HOST,www.apple.com.edgekey.net.globalredir.akadns.net,apple
 HOST,www.support.apple.com,apple

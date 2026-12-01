@@ -1856,6 +1856,7 @@ HOST-SUFFIX,apple-store.cn,geolocation-!cn
 HOST-SUFFIX,apple-store.net,geolocation-!cn
 HOST-SUFFIX,apple-store.wang,geolocation-!cn
 HOST-SUFFIX,apple-studies.com,geolocation-!cn
+HOST-SUFFIX,apple-support.akadns.net,geolocation-!cn
 HOST-SUFFIX,apple-usa.net,geolocation-!cn
 HOST-SUFFIX,apple-watch.com.ru,geolocation-!cn
 HOST-SUFFIX,apple.ae,geolocation-!cn
@@ -1879,6 +1880,7 @@ HOST-SUFFIX,apple.co.th,geolocation-!cn
 HOST-SUFFIX,apple.co.uk,geolocation-!cn
 HOST-SUFFIX,apple.com,geolocation-!cn
 HOST-SUFFIX,apple.com.af,geolocation-!cn
+HOST-SUFFIX,apple.com.akadns.net,geolocation-!cn
 HOST-SUFFIX,apple.com.au,geolocation-!cn
 HOST-SUFFIX,apple.com.bo,geolocation-!cn
 HOST-SUFFIX,apple.com.br,geolocation-!cn
@@ -1886,6 +1888,7 @@ HOST-SUFFIX,apple.com.cn,geolocation-!cn
 HOST-SUFFIX,apple.com.co,geolocation-!cn
 HOST-SUFFIX,apple.com.de,geolocation-!cn
 HOST-SUFFIX,apple.com.do,geolocation-!cn
+HOST-SUFFIX,apple.com.edgekey.net,geolocation-!cn
 HOST-SUFFIX,apple.com.gr,geolocation-!cn
 HOST-SUFFIX,apple.com.gy,geolocation-!cn
 HOST-SUFFIX,apple.com.jm,geolocation-!cn
@@ -4932,6 +4935,7 @@ HOST-SUFFIX,ccstatic.org,geolocation-!cn
 HOST-SUFFIX,cdkworkshop.com,geolocation-!cn
 HOST-SUFFIX,cdmatech.com,geolocation-!cn
 HOST-SUFFIX,cdn-apple.com,geolocation-!cn
+HOST-SUFFIX,cdn-apple.com.akadns.net,geolocation-!cn
 HOST-SUFFIX,cdn-cookieyes.com,geolocation-!cn
 HOST-SUFFIX,cdn-telegram.org,geolocation-!cn
 HOST-SUFFIX,cdn-terapeak.com,geolocation-!cn
@@ -11146,7 +11150,9 @@ HOST-SUFFIX,icloud-isupport.com,geolocation-!cn
 HOST-SUFFIX,icloud-sandbox.com,geolocation-!cn
 HOST-SUFFIX,icloud.ch,geolocation-!cn
 HOST-SUFFIX,icloud.com,geolocation-!cn
+HOST-SUFFIX,icloud.com.akadns.net,geolocation-!cn
 HOST-SUFFIX,icloud.com.cn,geolocation-!cn
+HOST-SUFFIX,icloud.com.edgekey.net,geolocation-!cn
 HOST-SUFFIX,icloud.de,geolocation-!cn
 HOST-SUFFIX,icloud.ee,geolocation-!cn
 HOST-SUFFIX,icloud.fi,geolocation-!cn
@@ -13364,6 +13370,7 @@ HOST-SUFFIX,lputil.com,geolocation-!cn
 HOST-SUFFIX,lqpjw.cyou,geolocation-!cn
 HOST-SUFFIX,lrfdsoftware.com,geolocation-!cn
 HOST-SUFFIX,lrysgee.xyz,geolocation-!cn
+HOST-SUFFIX,ls-apple.com.akadns.net,geolocation-!cn
 HOST-SUFFIX,lsawards.com,geolocation-!cn
 HOST-SUFFIX,lsj2.shop,geolocation-!cn
 HOST-SUFFIX,lsj40.xyz,geolocation-!cn
@@ -16456,6 +16463,7 @@ HOST-SUFFIX,orgc3-crl.verisign.com,geolocation-!cn
 HOST-SUFFIX,orgypornonly.com,geolocation-!cn
 HOST-SUFFIX,orgyxxxhub.com,geolocation-!cn
 HOST-SUFFIX,orientalasianporn.com,geolocation-!cn
+HOST-SUFFIX,origin-apple.com.akadns.net,geolocation-!cn
 HOST-SUFFIX,origin.com,geolocation-!cn
 HOST-SUFFIX,origin.tv,geolocation-!cn
 HOST-SUFFIX,originalhulu.com,geolocation-!cn
@@ -17864,6 +17872,7 @@ HOST-SUFFIX,puretaboo.com,geolocation-!cn
 HOST-SUFFIX,purextc.com,geolocation-!cn
 HOST-SUFFIX,puripuriunkomura.com,geolocation-!cn
 HOST-SUFFIX,pururin.to,geolocation-!cn
+HOST-SUFFIX,push-apple.com.akadns.net,geolocation-!cn
 HOST-SUFFIX,pushgrow.io,geolocation-!cn
 HOST-SUFFIX,pussy-pics.net,geolocation-!cn
 HOST-SUFFIX,pussy3dporn.com,geolocation-!cn
@@ -24611,7 +24620,6 @@ HOST,app-site-association.cdn-apple.com,geolocation-!cn
 HOST,appldnld.apple.com,geolocation-!cn
 HOST,appldnld.g.aaplimg.com,geolocation-!cn
 HOST,apple-tv-plus-press.apple.com,geolocation-!cn
-HOST,apple.com.akadns.net,geolocation-!cn
 HOST,appleid.cdn-apple.com,geolocation-!cn
 HOST,appleworldwidedeveloper.hb-api.omtrdc.net,geolocation-!cn
 HOST,appleworldwidedeveloper.sc.omtrdc.net,geolocation-!cn
@@ -24744,7 +24752,6 @@ HOST,cn.windowssearch.com,geolocation-!cn
 HOST,collaborate.download.prss.microsoft.com,geolocation-!cn
 HOST,collaborateppe.download.prss.microsoft.com,geolocation-!cn
 HOST,communities.apple.com,geolocation-!cn
-HOST,configuration-lb.ls-apple.com.akadns.net,geolocation-!cn
 HOST,configuration.apple.com,geolocation-!cn
 HOST,configuration.apple.com.akadns.net,geolocation-!cn
 HOST,configuration.ls.apple.com,geolocation-!cn
@@ -25355,7 +25362,6 @@ HOST,pubg1.battleye.com,geolocation-!cn
 HOST,public-us-pingsx.api.clonoth.com,geolocation-!cn
 HOST,publicassets.cdn-apple.com,geolocation-!cn
 HOST,publicca.googleapis.com,geolocation-!cn
-HOST,push-apple.com.akadns.net,geolocation-!cn
 HOST,pvr-hamivideo.cdn.hinet.net,geolocation-!cn
 HOST,q676790b.pmhcjk.com,geolocation-!cn
 HOST,qiao-cn.com,geolocation-!cn
@@ -25870,7 +25876,6 @@ HOST,wwis-dubc1-vip96.adobe.com,geolocation-!cn
 HOST,wwis-dubc1-vip97.adobe.com,geolocation-!cn
 HOST,wwis-dubc1-vip98.adobe.com,geolocation-!cn
 HOST,wwis-dubc1-vip99.adobe.com,geolocation-!cn
-HOST,www-cdn.icloud.com.akadns.net,geolocation-!cn
 HOST,www-google-analytics.l.google.com,geolocation-!cn
 HOST,www-googletagmanager.l.google.com,geolocation-!cn
 HOST,www.apple.com,geolocation-!cn

@@ -8,7 +8,9 @@ HOST-SUFFIX,icloud-isupport.com,icloud
 HOST-SUFFIX,icloud-sandbox.com,icloud
 HOST-SUFFIX,icloud.ch,icloud
 HOST-SUFFIX,icloud.com,icloud
+HOST-SUFFIX,icloud.com.akadns.net,icloud
 HOST-SUFFIX,icloud.com.cn,icloud
+HOST-SUFFIX,icloud.com.edgekey.net,icloud
 HOST-SUFFIX,icloud.de,icloud
 HOST-SUFFIX,icloud.ee,icloud
 HOST-SUFFIX,icloud.fi,icloud
@@ -52,4 +54,3 @@ HOST-SUFFIX,me.com,icloud
 HOST-SUFFIX,myicloud.net,icloud
 HOST-SUFFIX,mylcloud.net,icloud
 HOST-SUFFIX,wwwicloud.com,icloud
-HOST,www-cdn.icloud.com.akadns.net,icloud
