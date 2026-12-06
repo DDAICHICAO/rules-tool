@@ -1,7 +1,9 @@
 HOST-SUFFIX,agentclientprotocol.com,category-ai-chat-!cn
+HOST-SUFFIX,ai.meta.com,category-ai-chat-!cn
 HOST-SUFFIX,ai.studio,category-ai-chat-!cn
 HOST-SUFFIX,aicode.googleapis.com,category-ai-chat-!cn
 HOST-SUFFIX,aida.googleapis.com,category-ai-chat-!cn
+HOST-SUFFIX,aidemos.meta.com,category-ai-chat-!cn
 HOST-SUFFIX,aisandbox-pa.googleapis.com,category-ai-chat-!cn
 HOST-SUFFIX,aistudio.google.com,category-ai-chat-!cn
 HOST-SUFFIX,ant.dev,category-ai-chat-!cn
@@ -114,6 +116,7 @@ HOST-SUFFIX,labs.google.com,category-ai-chat-!cn
 HOST-SUFFIX,labstailwind.pa.googleapis.com,category-ai-chat-!cn
 HOST-SUFFIX,langchain.com,category-ai-chat-!cn
 HOST-SUFFIX,liveperson.net,category-ai-chat-!cn
+HOST-SUFFIX,llama.com,category-ai-chat-!cn
 HOST-SUFFIX,lmstudio.ai,category-ai-chat-!cn
 HOST-SUFFIX,lovart.ai,category-ai-chat-!cn
 HOST-SUFFIX,lpsnmedia.net,category-ai-chat-!cn
@@ -147,6 +150,7 @@ HOST-SUFFIX,opal.google.com,category-ai-chat-!cn
 HOST-SUFFIX,openai.com,category-ai-chat-!cn
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,category-ai-chat-!cn
 HOST-SUFFIX,openai.org,category-ai-chat-!cn
+HOST-SUFFIX,openaimerge.com,category-ai-chat-!cn
 HOST-SUFFIX,openart.ai,category-ai-chat-!cn
 HOST-SUFFIX,openclaw.ai,category-ai-chat-!cn
 HOST-SUFFIX,opencode.ai,category-ai-chat-!cn
@@ -162,6 +166,7 @@ HOST-SUFFIX,pplx.ai,category-ai-chat-!cn
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,category-ai-chat-!cn
 HOST-SUFFIX,qoder.com,category-ai-chat-!cn
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,category-ai-chat-!cn
+HOST-SUFFIX,searchgpt.com,category-ai-chat-!cn
 HOST-SUFFIX,sider.ai,category-ai-chat-!cn
 HOST-SUFFIX,sora.com,category-ai-chat-!cn
 HOST-SUFFIX,spicywriter.com,category-ai-chat-!cn
@@ -174,6 +179,7 @@ HOST-SUFFIX,trae.ai,category-ai-chat-!cn
 HOST-SUFFIX,tripo3d.ai,category-ai-chat-!cn
 HOST-SUFFIX,turn.livekit.cloud,category-ai-chat-!cn
 HOST-SUFFIX,typesafe.ai,category-ai-chat-!cn
+HOST-SUFFIX,vibes.ai,category-ai-chat-!cn
 HOST-SUFFIX,windsurf.build,category-ai-chat-!cn
 HOST-SUFFIX,windsurf.com,category-ai-chat-!cn
 HOST-SUFFIX,x.ai,category-ai-chat-!cn
@@ -203,6 +209,8 @@ HOST,http-intake.logs.us5.datadoghq.com,category-ai-chat-!cn
 HOST,notebooklm-pa.googleapis.com,category-ai-chat-!cn
 HOST,notebooklm.googleapis.com,category-ai-chat-!cn
 HOST,o1158394.ingest.us.sentry.io,category-ai-chat-!cn
+HOST,o207216.ingest.sentry.io,category-ai-chat-!cn
+HOST,o207216.ingest.us.sentry.io,category-ai-chat-!cn
 HOST,o33249.ingest.sentry.io,category-ai-chat-!cn
 HOST,o33249.ingest.us.sentry.io,category-ai-chat-!cn
 HOST,openai.qualtrics.com,category-ai-chat-!cn

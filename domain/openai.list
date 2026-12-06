@@ -10,9 +10,13 @@ HOST-SUFFIX,oaiusercontent.com,openai
 HOST-SUFFIX,openai.com,openai
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,openai
 HOST-SUFFIX,openai.org,openai
+HOST-SUFFIX,openaimerge.com,openai
+HOST-SUFFIX,searchgpt.com,openai
 HOST-SUFFIX,sora.com,openai
 HOST-SUFFIX,turn.livekit.cloud,openai
 HOST,browser-intake-datadoghq.com,openai
+HOST,o207216.ingest.sentry.io,openai
+HOST,o207216.ingest.us.sentry.io,openai
 HOST,o33249.ingest.sentry.io,openai
 HOST,o33249.ingest.us.sentry.io,openai
 HOST,openai.qualtrics.com,openai
