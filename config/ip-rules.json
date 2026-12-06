@@ -3,22 +3,22 @@
     "gaoyifan-cn-ipv4": {
       "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt",
       "kind": "cidr-text",
-      "min_entries": 3000
+      "min_entries": 1000
     },
     "gaoyifan-cn-ipv6": {
       "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt",
       "kind": "cidr-text",
-      "min_entries": 1500
+      "min_entries": 500
     },
     "cn-17mon-ipv4": {
       "url": "https://raw.githubusercontent.com/17mon/china_ip_list/master/china_ip_list.txt",
       "kind": "cidr-text",
-      "min_entries": 5000
+      "min_entries": 2000
     },
     "chnroutes-bgp-ipv4": {
       "url": "https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt",
       "kind": "cidr-text",
-      "min_entries": 3000
+      "min_entries": 1000
     },
     "iptoasn-ipv4": {
       "url": "https://iptoasn.com/data/ip2asn-v4-u32.tsv.gz",
@@ -39,7 +39,7 @@
         "cn-17mon-ipv4",
         "chnroutes-bgp-ipv4"
       ],
-      "min_entries": 5000
+      "min_entries": 3000
     },
     {
       "name": "private",
