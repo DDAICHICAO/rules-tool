@@ -88,7 +88,7 @@
 | `domain/xbox.srs` | 42 |
 | `domain/youtube.srs` | 178 |
 | `ip/apple.srs` | 21 |
-| `ip/cn.srs` | 8474 |
+| `ip/cn.srs` | 8470 |
 | `ip/google.srs` | 1067 |
 | `ip/private.srs` | 18 |
 | `ip/telegram.srs` | 12 |
