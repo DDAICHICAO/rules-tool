@@ -7495,6 +7495,7 @@ IP-CIDR6,2404:bc0:4620::/44,no-resolve
 IP-CIDR6,2404:bc0:4f00::/43,no-resolve
 IP-CIDR6,2404:1c80::/32,no-resolve
 IP-CIDR6,2404:3700::/48,no-resolve
+IP-CIDR6,2404:4540::/48,no-resolve
 IP-CIDR6,2404:4dc0::/32,no-resolve
 IP-CIDR6,2404:6380::/48,no-resolve
 IP-CIDR6,2404:6380:1000::/48,no-resolve
