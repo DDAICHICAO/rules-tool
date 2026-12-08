@@ -1,6 +1,6 @@
 # Quantumult X 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`3b638b55da25`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`9841dd80a8f2`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.list`
 - **支持域名规则类型**：精确、后缀、关键词（不含正则）
@@ -83,7 +83,7 @@ https://raw.githubusercontent.com/DDAICHICAO/rules-tool/quanx/ip/cn.list, tag=CN
 | `domain/xbox.list` | 42 |
 | `domain/youtube.list` | 178 |
 | `ip/apple.list` | 21 |
-| `ip/cn.list` | 8471 |
+| `ip/cn.list` | 8468 |
 | `ip/google.list` | 1067 |
 | `ip/private.list` | 18 |
 | `ip/telegram.list` | 12 |
