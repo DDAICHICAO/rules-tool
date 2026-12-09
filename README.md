@@ -1,6 +1,6 @@
 # Egern 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`9841dd80a8f2`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`117f1c1d51b2`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.yaml`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -31,10 +31,10 @@ rules:
 | `domain/bilibili.yaml` | 53 |
 | `domain/binance.yaml` | 45 |
 | `domain/category-ads-all.yaml` | 912 |
-| `domain/category-ai-chat-!cn.yaml` | 228 |
+| `domain/category-ai-chat-!cn.yaml` | 230 |
 | `domain/category-pt.yaml` | 127 |
 | `domain/cloudflare.yaml` | 76 |
-| `domain/cn.yaml` | 8687 |
+| `domain/cn.yaml` | 8685 |
 | `domain/cursor.yaml` | 5 |
 | `domain/dazn.yaml` | 8 |
 | `domain/deepseek.yaml` | 2 |
@@ -45,7 +45,7 @@ rules:
 | `domain/dropbox.yaml` | 25 |
 | `domain/epicgames.yaml` | 33 |
 | `domain/facebook.yaml` | 397 |
-| `domain/geolocation-!cn.yaml` | 26081 |
+| `domain/geolocation-!cn.yaml` | 26080 |
 | `domain/geolocation-!cn@cn.yaml` | 1127 |
 | `domain/github-copilot.yaml` | 7 |
 | `domain/github.yaml` | 66 |
@@ -87,7 +87,7 @@ rules:
 | `domain/xbox.yaml` | 42 |
 | `domain/youtube.yaml` | 178 |
 | `ip/apple.yaml` | 21 |
-| `ip/cn.yaml` | 8468 |
+| `ip/cn.yaml` | 8464 |
 | `ip/google.yaml` | 1067 |
 | `ip/private.yaml` | 18 |
 | `ip/telegram.yaml` | 12 |
