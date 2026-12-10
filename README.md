@@ -1,6 +1,6 @@
 # mihomo 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`117f1c1d51b2`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`af726614e140`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.mrs`
 - **支持域名规则类型**：精确、后缀（不含关键词与通用正则）
@@ -36,11 +36,11 @@ rule-providers:
 | `domain/bahamut.mrs` | 5 |
 | `domain/bilibili.mrs` | 53 |
 | `domain/binance.mrs` | 45 |
-| `domain/category-ads-all.mrs` | 911 |
+| `domain/category-ads-all.mrs` | 917 |
 | `domain/category-ai-chat-!cn.mrs` | 229 |
 | `domain/category-pt.mrs` | 127 |
 | `domain/cloudflare.mrs` | 76 |
-| `domain/cn.mrs` | 8682 |
+| `domain/cn.mrs` | 8689 |
 | `domain/cursor.mrs` | 5 |
 | `domain/dazn.mrs` | 8 |
 | `domain/deepseek.mrs` | 2 |
