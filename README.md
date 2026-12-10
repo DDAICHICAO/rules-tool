@@ -1,6 +1,6 @@
 # Egern 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`117f1c1d51b2`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`af726614e140`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.yaml`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -30,11 +30,11 @@ rules:
 | `domain/bahamut.yaml` | 5 |
 | `domain/bilibili.yaml` | 53 |
 | `domain/binance.yaml` | 45 |
-| `domain/category-ads-all.yaml` | 912 |
+| `domain/category-ads-all.yaml` | 918 |
 | `domain/category-ai-chat-!cn.yaml` | 230 |
 | `domain/category-pt.yaml` | 127 |
 | `domain/cloudflare.yaml` | 76 |
-| `domain/cn.yaml` | 8685 |
+| `domain/cn.yaml` | 8692 |
 | `domain/cursor.yaml` | 5 |
 | `domain/dazn.yaml` | 8 |
 | `domain/deepseek.yaml` | 2 |
