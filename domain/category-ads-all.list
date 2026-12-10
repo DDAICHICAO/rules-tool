@@ -12,6 +12,8 @@ HOST-SUFFIX,a.youdao.com,category-ads-all
 HOST-SUFFIX,aaid.umeng.com,category-ads-all
 HOST-SUFFIX,aaxads.com,category-ads-all
 HOST-SUFFIX,acjs.aliyun.com,category-ads-all
+HOST-SUFFIX,ad-cdn.qingting.fm,category-ads-all
+HOST-SUFFIX,ad-cdn.qtfm.cn,category-ads-all
 HOST-SUFFIX,ad-delivery.net,category-ads-all
 HOST-SUFFIX,ad-srv.net,category-ads-all
 HOST-SUFFIX,ad.12306.cn,category-ads-all
@@ -27,7 +29,9 @@ HOST-SUFFIX,ad.m.iqiyi.com,category-ads-all
 HOST-SUFFIX,ad.mail.ru,category-ads-all
 HOST-SUFFIX,ad.mi.com,category-ads-all
 HOST-SUFFIX,ad.mobile.youku.com,category-ads-all
+HOST-SUFFIX,ad.qingting.fm,category-ads-all
 HOST-SUFFIX,ad.qq.com,category-ads-all
+HOST-SUFFIX,ad.qtfm.cn,category-ads-all
 HOST-SUFFIX,ad.qun.qq.com,category-ads-all
 HOST-SUFFIX,ad.sina.com.cn,category-ads-all
 HOST-SUFFIX,ad.tencentmusic.com,category-ads-all
@@ -74,6 +78,8 @@ HOST-SUFFIX,adjust.io,category-ads-all
 HOST-SUFFIX,adjust.net.in,category-ads-all
 HOST-SUFFIX,adjust.world,category-ads-all
 HOST-SUFFIX,adkwai.com,category-ads-all
+HOST-SUFFIX,adlaunch.qingting.fm,category-ads-all
+HOST-SUFFIX,adlaunch.qtfm.cn,category-ads-all
 HOST-SUFFIX,admetrica.ru,category-ads-all
 HOST-SUFFIX,admob-cn.com,category-ads-all
 HOST-SUFFIX,admob.com,category-ads-all

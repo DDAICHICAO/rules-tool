@@ -533,6 +533,8 @@ HOST-SUFFIX,activity05.com,cn
 HOST-SUFFIX,activitybyte.com,cn
 HOST-SUFFIX,acwifi.net,cn
 HOST-SUFFIX,acwing.com,cn
+HOST-SUFFIX,ad-cdn.qingting.fm,cn
+HOST-SUFFIX,ad-cdn.qtfm.cn,cn
 HOST-SUFFIX,ad.api.3g.youku.com,cn
 HOST-SUFFIX,ad.api.mobile.youku.com,cn
 HOST-SUFFIX,ad.api.moji.com,cn
@@ -542,7 +544,9 @@ HOST-SUFFIX,ad.intl.xiaomi.com,cn
 HOST-SUFFIX,ad.m.iqiyi.com,cn
 HOST-SUFFIX,ad.mi.com,cn
 HOST-SUFFIX,ad.mobile.youku.com,cn
+HOST-SUFFIX,ad.qingting.fm,cn
 HOST-SUFFIX,ad.qq.com,cn
+HOST-SUFFIX,ad.qtfm.cn,cn
 HOST-SUFFIX,ad.qun.qq.com,cn
 HOST-SUFFIX,ad.sina.com.cn,cn
 HOST-SUFFIX,ad.tencentmusic.com,cn
@@ -574,6 +578,8 @@ HOST-SUFFIX,adhuanxiao.com,cn
 HOST-SUFFIX,adimg.mobile.sina.cn,cn
 HOST-SUFFIX,adimg.uve.weibo.com,cn
 HOST-SUFFIX,adkwai.com,cn
+HOST-SUFFIX,adlaunch.qingting.fm,cn
+HOST-SUFFIX,adlaunch.qtfm.cn,cn
 HOST-SUFFIX,admin5.com,cn
 HOST-SUFFIX,admincdn.com,cn
 HOST-SUFFIX,admob.xiaomi.com,cn
@@ -5987,6 +5993,7 @@ HOST-SUFFIX,qingsongchou.com,cn
 HOST-SUFFIX,qingstor.com,cn
 HOST-SUFFIX,qingting.fm,cn
 HOST-SUFFIX,qingtingai.net,cn
+HOST-SUFFIX,qingtingfm.com,cn
 HOST-SUFFIX,qingtingtrip.com,cn
 HOST-SUFFIX,qingzhouip.com,cn
 HOST-SUFFIX,qiniu.com,cn

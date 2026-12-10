@@ -1,6 +1,6 @@
 # Quantumult X 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`117f1c1d51b2`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`af726614e140`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.list`
 - **支持域名规则类型**：精确、后缀、关键词（不含正则）
@@ -26,11 +26,11 @@ https://raw.githubusercontent.com/DDAICHICAO/rules-tool/quanx/ip/cn.list, tag=CN
 | `domain/bahamut.list` | 5 |
 | `domain/bilibili.list` | 53 |
 | `domain/binance.list` | 45 |
-| `domain/category-ads-all.list` | 911 |
+| `domain/category-ads-all.list` | 917 |
 | `domain/category-ai-chat-!cn.list` | 229 |
 | `domain/category-pt.list` | 127 |
 | `domain/cloudflare.list` | 76 |
-| `domain/cn.list` | 8682 |
+| `domain/cn.list` | 8689 |
 | `domain/cursor.list` | 5 |
 | `domain/dazn.list` | 8 |
 | `domain/deepseek.list` | 2 |
