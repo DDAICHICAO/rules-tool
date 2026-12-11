@@ -83,7 +83,7 @@ https://raw.githubusercontent.com/DDAICHICAO/rules-tool/quanx/ip/cn.list, tag=CN
 | `domain/xbox.list` | 42 |
 | `domain/youtube.list` | 178 |
 | `ip/apple.list` | 21 |
-| `ip/cn.list` | 8470 |
+| `ip/cn.list` | 8469 |
 | `ip/google.list` | 1067 |
 | `ip/private.list` | 18 |
 | `ip/telegram.list` | 12 |
