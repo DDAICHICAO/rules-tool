@@ -11,6 +11,7 @@ HOST-SUFFIX,anthropic.com,category-ai-chat-!cn
 HOST-SUFFIX,anthropic.team,category-ai-chat-!cn
 HOST-SUFFIX,antigravity-unleash.goog,category-ai-chat-!cn
 HOST-SUFFIX,antigravity.google,category-ai-chat-!cn
+HOST-SUFFIX,antigravity.google.com,category-ai-chat-!cn
 HOST-SUFFIX,antspace.dev,category-ai-chat-!cn
 HOST-SUFFIX,anythingllm.com,category-ai-chat-!cn
 HOST-SUFFIX,arena.ai,category-ai-chat-!cn
@@ -166,6 +167,7 @@ HOST-SUFFIX,pplx.ai,category-ai-chat-!cn
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,category-ai-chat-!cn
 HOST-SUFFIX,qoder.com,category-ai-chat-!cn
 HOST-SUFFIX,qwen.ai,category-ai-chat-!cn
+HOST-SUFFIX,qwen.com,category-ai-chat-!cn
 HOST-SUFFIX,qwenlm.ai,category-ai-chat-!cn
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,category-ai-chat-!cn
 HOST-SUFFIX,searchgpt.com,category-ai-chat-!cn
@@ -189,10 +191,15 @@ HOST-SUFFIX,youmind.ai,category-ai-chat-!cn
 HOST-SUFFIX,youmind.com,category-ai-chat-!cn
 HOST-SUFFIX,youmind.site,category-ai-chat-!cn
 HOST,ai.google.dev,category-ai-chat-!cn
+HOST,aicode.clients.google.com,category-ai-chat-!cn
+HOST,aicode.clients6.google.com,category-ai-chat-!cn
+HOST,alkalicore-pa.clients.google.com,category-ai-chat-!cn
 HOST,alkalicore-pa.clients6.google.com,category-ai-chat-!cn
+HOST,alkalimakersuite-pa.clients.google.com,category-ai-chat-!cn
 HOST,alkalimakersuite-pa.clients6.google.com,category-ai-chat-!cn
 HOST,antigravity-pa.googleapis.com,category-ai-chat-!cn
 HOST,antigravity.googleapis.com,category-ai-chat-!cn
+HOST,antigravity.static.usercontent.goog,category-ai-chat-!cn
 HOST,appsgenaiserver-pa.clients.google.com,category-ai-chat-!cn
 HOST,appsgenaiserver-pa.clients6.google.com,category-ai-chat-!cn
 HOST,appsgenaiserver-pa.googleapis.com,category-ai-chat-!cn
@@ -226,4 +233,5 @@ HOST,pplx-res.cloudinary.com,category-ai-chat-!cn
 HOST,production-copilot-host-westus.webpubsub.azure.com,category-ai-chat-!cn
 HOST,production-openaicom-storage.azureedge.net,category-ai-chat-!cn
 HOST,servd-anthropic-website.b-cdn.net,category-ai-chat-!cn
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,category-ai-chat-!cn
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,category-ai-chat-!cn

@@ -1736,6 +1736,7 @@ HOST-SUFFIX,anthropic.com,geolocation-!cn
 HOST-SUFFIX,anthropic.team,geolocation-!cn
 HOST-SUFFIX,antigravity-unleash.goog,geolocation-!cn
 HOST-SUFFIX,antigravity.google,geolocation-!cn
+HOST-SUFFIX,antigravity.google.com,geolocation-!cn
 HOST-SUFFIX,antiphishing.nl,geolocation-!cn
 HOST-SUFFIX,antiphishing.ru,geolocation-!cn
 HOST-SUFFIX,antspace.dev,geolocation-!cn
@@ -18040,6 +18041,7 @@ HOST-SUFFIX,qwant.fr,geolocation-!cn
 HOST-SUFFIX,qwant.it,geolocation-!cn
 HOST-SUFFIX,qwapi.com,geolocation-!cn
 HOST-SUFFIX,qwen.ai,geolocation-!cn
+HOST-SUFFIX,qwen.com,geolocation-!cn
 HOST-SUFFIX,qwenlm.ai,geolocation-!cn
 HOST-SUFFIX,qysg.cc,geolocation-!cn
 HOST-SUFFIX,qysg7.buzz,geolocation-!cn
@@ -24565,8 +24567,12 @@ HOST,afa7f374f51cc8991.awsglobalaccelerator.com,geolocation-!cn
 HOST,agb9r0ad.qllfkl.com,geolocation-!cn
 HOST,agency-adv.ozon.ru,geolocation-!cn
 HOST,ai.google.dev,geolocation-!cn
+HOST,aicode.clients.google.com,geolocation-!cn
+HOST,aicode.clients6.google.com,geolocation-!cn
 HOST,alibaba.cdn.steampipe.steamcontent.com,geolocation-!cn
+HOST,alkalicore-pa.clients.google.com,geolocation-!cn
 HOST,alkalicore-pa.clients6.google.com,geolocation-!cn
+HOST,alkalimakersuite-pa.clients.google.com,geolocation-!cn
 HOST,alkalimakersuite-pa.clients6.google.com,geolocation-!cn
 HOST,alt-r.my.com,geolocation-!cn
 HOST,alt1-mtalk.google.com,geolocation-!cn
@@ -24601,6 +24607,7 @@ HOST,angle.com.tw,geolocation-!cn
 HOST,anime-rule34-world.b-cdn.net,geolocation-!cn
 HOST,antigravity-pa.googleapis.com,geolocation-!cn
 HOST,antigravity.googleapis.com,geolocation-!cn
+HOST,antigravity.static.usercontent.goog,geolocation-!cn
 HOST,aod-pod-uk-live.akamaized.net,geolocation-!cn
 HOST,aod-ssl.itunes.apple.com,geolocation-!cn
 HOST,aod.itunes.apple.com,geolocation-!cn
@@ -25780,6 +25787,7 @@ HOST,weather-map.apple.com,geolocation-!cn
 HOST,weather-map2.apple.com,geolocation-!cn
 HOST,weatherkit.apple.com,geolocation-!cn
 HOST,web-analytics.wildberries.ru,geolocation-!cn
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,geolocation-!cn
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,geolocation-!cn
 HOST,weblive-hamivideo.cdn.hinet.net,geolocation-!cn
 HOST,weblivea-hamivideo.cdn.hinet.net,geolocation-!cn

@@ -33,6 +33,7 @@ HOST-SUFFIX,androidify.com,google
 HOST-SUFFIX,angulardart.org,google
 HOST-SUFFIX,antigravity-unleash.goog,google
 HOST-SUFFIX,antigravity.google,google
+HOST-SUFFIX,antigravity.google.com,google
 HOST-SUFFIX,api.ai,google
 HOST-SUFFIX,apigee.com,google
 HOST-SUFFIX,app-ads-services.com,google
@@ -888,7 +889,11 @@ HOST,2mdn.net,google
 HOST,admob-cn.com,google
 HOST,adservice.google.com,google
 HOST,ai.google.dev,google
+HOST,aicode.clients.google.com,google
+HOST,aicode.clients6.google.com,google
+HOST,alkalicore-pa.clients.google.com,google
 HOST,alkalicore-pa.clients6.google.com,google
+HOST,alkalimakersuite-pa.clients.google.com,google
 HOST,alkalimakersuite-pa.clients6.google.com,google
 HOST,alt1-mtalk.google.com,google
 HOST,alt2-mtalk.google.com,google
@@ -902,6 +907,7 @@ HOST,analytics.google.com,google
 HOST,android.googlesource.com,google
 HOST,antigravity-pa.googleapis.com,google
 HOST,antigravity.googleapis.com,google
+HOST,antigravity.static.usercontent.goog,google
 HOST,app-analytics-services.com,google
 HOST,app-measurement-cn.com,google
 HOST,app-measurement.com,google
@@ -1113,6 +1119,7 @@ HOST,tools.google.com,google
 HOST,update.crashlytics.com,google
 HOST,update.googleapis.com,google
 HOST,wear.googleapis.com,google
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,google
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,google
 HOST,www-google-analytics.l.google.com,google
 HOST,www-googletagmanager.l.google.com,google

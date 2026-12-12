@@ -5,6 +5,7 @@ HOST-SUFFIX,aisandbox-pa.googleapis.com,google-gemini
 HOST-SUFFIX,aistudio.google.com,google-gemini
 HOST-SUFFIX,antigravity-unleash.goog,google-gemini
 HOST-SUFFIX,antigravity.google,google-gemini
+HOST-SUFFIX,antigravity.google.com,google-gemini
 HOST-SUFFIX,bard.google.com,google-gemini
 HOST-SUFFIX,deepmind.com,google-gemini
 HOST-SUFFIX,deepmind.google,google-gemini
@@ -33,10 +34,15 @@ HOST-SUFFIX,proactivebackend-pa.googleapis.com,google-gemini
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,google-gemini
 HOST-SUFFIX,stitch.withgoogle.com,google-gemini
 HOST,ai.google.dev,google-gemini
+HOST,aicode.clients.google.com,google-gemini
+HOST,aicode.clients6.google.com,google-gemini
+HOST,alkalicore-pa.clients.google.com,google-gemini
 HOST,alkalicore-pa.clients6.google.com,google-gemini
+HOST,alkalimakersuite-pa.clients.google.com,google-gemini
 HOST,alkalimakersuite-pa.clients6.google.com,google-gemini
 HOST,antigravity-pa.googleapis.com,google-gemini
 HOST,antigravity.googleapis.com,google-gemini
+HOST,antigravity.static.usercontent.goog,google-gemini
 HOST,appsgenaiserver-pa.clients.google.com,google-gemini
 HOST,appsgenaiserver-pa.clients6.google.com,google-gemini
 HOST,appsgenaiserver-pa.googleapis.com,google-gemini
@@ -47,4 +53,5 @@ HOST,geminiweb-pa.clients.google.com,google-gemini
 HOST,geminiweb-pa.clients6.google.com,google-gemini
 HOST,notebooklm-pa.googleapis.com,google-gemini
 HOST,notebooklm.googleapis.com,google-gemini
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,google-gemini
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,google-gemini
