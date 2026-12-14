@@ -1263,6 +1263,7 @@ HOST-SUFFIX,alexafund.com.cn,geolocation-!cn
 HOST-SUFFIX,alexanderstreet.com,geolocation-!cn
 HOST-SUFFIX,alfa.me,geolocation-!cn
 HOST-SUFFIX,alfabank.ru,geolocation-!cn
+HOST-SUFFIX,alfabank.sale,geolocation-!cn
 HOST-SUFFIX,alfabank.st,geolocation-!cn
 HOST-SUFFIX,alfadirect.ru,geolocation-!cn
 HOST-SUFFIX,alfera.com.hk,geolocation-!cn
@@ -9066,6 +9067,7 @@ HOST-SUFFIX,g-technology.com,geolocation-!cn
 HOST-SUFFIX,g-tun.com,geolocation-!cn
 HOST-SUFFIX,g-tvapp.com,geolocation-!cn
 HOST-SUFFIX,g-xxxhub.com,geolocation-!cn
+HOST-SUFFIX,g.ai,geolocation-!cn
 HOST-SUFFIX,g.cn,geolocation-!cn
 HOST-SUFFIX,g.co,geolocation-!cn
 HOST-SUFFIX,g.dev,geolocation-!cn
@@ -20424,6 +20426,7 @@ HOST-SUFFIX,t-msedge.net,geolocation-!cn
 HOST-SUFFIX,t-ofp.ru,geolocation-!cn
 HOST-SUFFIX,t-pulse.ru,geolocation-!cn
 HOST-SUFFIX,t-splines.com,geolocation-!cn
+HOST-SUFFIX,t-static-wv.ru,geolocation-!cn
 HOST-SUFFIX,t-static.ru,geolocation-!cn
 HOST-SUFFIX,t-stekovka.ru,geolocation-!cn
 HOST-SUFFIX,t-tech.dev,geolocation-!cn
@@ -20509,6 +20512,7 @@ HOST-SUFFIX,taylorandfrancis.com,geolocation-!cn
 HOST-SUFFIX,taylorfrancis.com,geolocation-!cn
 HOST-SUFFIX,tb-esim.ru,geolocation-!cn
 HOST-SUFFIX,tb.pro,geolocation-!cn
+HOST-SUFFIX,tb.ru,geolocation-!cn
 HOST-SUFFIX,tbank-online.com,geolocation-!cn
 HOST-SUFFIX,tbank.ru,geolocation-!cn
 HOST-SUFFIX,tbib.org,geolocation-!cn

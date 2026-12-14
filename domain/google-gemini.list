@@ -11,6 +11,7 @@ HOST-SUFFIX,deepmind.com,google-gemini
 HOST-SUFFIX,deepmind.google,google-gemini
 HOST-SUFFIX,flow.google,google-gemini
 HOST-SUFFIX,flow.google.com,google-gemini
+HOST-SUFFIX,g.ai,google-gemini
 HOST-SUFFIX,geller-pa.googleapis.com,google-gemini
 HOST-SUFFIX,gemini.google,google-gemini
 HOST-SUFFIX,gemini.google.com,google-gemini
