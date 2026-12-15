@@ -583,6 +583,7 @@ HOST-SUFFIX,yandex-ad.cn,geolocation-!cn@cn
 HOST-SUFFIX,yeshen.com,geolocation-!cn@cn
 HOST-SUFFIX,yostar.cn,geolocation-!cn@cn
 HOST-SUFFIX,z.cn,geolocation-!cn@cn
+HOST-SUFFIX,zh.okaapps.com,geolocation-!cn@cn
 HOST,2mdn-cn.net,geolocation-!cn@cn
 HOST,2mdn.net,geolocation-!cn@cn
 HOST,a1.mzstatic.com,geolocation-!cn@cn

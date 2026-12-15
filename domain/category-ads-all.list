@@ -1,7 +1,6 @@
 HOST-SUFFIX,1rx.io,category-ads-all
 HOST-SUFFIX,2mdn-cn.net,category-ads-all
 HOST-SUFFIX,2mdn.net,category-ads-all
-HOST-SUFFIX,51.la,category-ads-all
 HOST-SUFFIX,51y5.net,category-ads-all
 HOST-SUFFIX,7box.vip,category-ads-all
 HOST-SUFFIX,a.adtng.com,category-ads-all
@@ -296,7 +295,6 @@ HOST-SUFFIX,cupid.iqiyi.com,category-ads-all
 HOST-SUFFIX,cxhub.ru,category-ads-all
 HOST-SUFFIX,da.hunantv.com,category-ads-all
 HOST-SUFFIX,da.mgtv.com,category-ads-all
-HOST-SUFFIX,data.flurry.com,category-ads-all
 HOST-SUFFIX,data.mistat.india.xiaomi.com,category-ads-all
 HOST-SUFFIX,data.mistat.intl.xiaomi.com,category-ads-all
 HOST-SUFFIX,data.mistat.rus.xiaomi.com,category-ads-all
@@ -309,6 +307,7 @@ HOST-SUFFIX,dig.bdurl.net,category-ads-all
 HOST-SUFFIX,doubleclick-cn.net,category-ads-all
 HOST-SUFFIX,doubleclick.cn,category-ads-all
 HOST-SUFFIX,doubleclick.com,category-ads-all
+HOST-SUFFIX,doubleclick.ne.jp,category-ads-all
 HOST-SUFFIX,doubleclick.net,category-ads-all
 HOST-SUFFIX,drmcmm.baidu.com,category-ads-all
 HOST-SUFFIX,dt.dbankcloud.ru,category-ads-all
