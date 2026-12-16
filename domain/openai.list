@@ -10,6 +10,7 @@ HOST-SUFFIX,oaiusercontent.com,openai
 HOST-SUFFIX,openai.com,openai
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,openai
 HOST-SUFFIX,openai.org,openai
+HOST-SUFFIX,openaifoundation.org,openai
 HOST-SUFFIX,openaimerge.com,openai
 HOST-SUFFIX,searchgpt.com,openai
 HOST-SUFFIX,sora.com,openai

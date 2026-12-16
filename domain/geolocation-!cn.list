@@ -16394,6 +16394,7 @@ HOST-SUFFIX,opal.google.com,geolocation-!cn
 HOST-SUFFIX,openai.com,geolocation-!cn
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,geolocation-!cn
 HOST-SUFFIX,openai.org,geolocation-!cn
+HOST-SUFFIX,openaifoundation.org,geolocation-!cn
 HOST-SUFFIX,openaimerge.com,geolocation-!cn
 HOST-SUFFIX,openamt.com,geolocation-!cn
 HOST-SUFFIX,openapiplatform.com,geolocation-!cn
@@ -20440,6 +20441,7 @@ HOST-SUFFIX,t.finance,geolocation-!cn
 HOST-SUFFIX,t.me,geolocation-!cn
 HOST-SUFFIX,t2.ru,geolocation-!cn
 HOST-SUFFIX,t66y.com,geolocation-!cn
+HOST-SUFFIX,tabbit.ai,geolocation-!cn
 HOST-SUFFIX,taboola.com,geolocation-!cn
 HOST-SUFFIX,tabooporn.tv,geolocation-!cn
 HOST-SUFFIX,tabooporns.com,geolocation-!cn

@@ -152,6 +152,7 @@ HOST-SUFFIX,opal.google.com,category-ai-chat-!cn
 HOST-SUFFIX,openai.com,category-ai-chat-!cn
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,category-ai-chat-!cn
 HOST-SUFFIX,openai.org,category-ai-chat-!cn
+HOST-SUFFIX,openaifoundation.org,category-ai-chat-!cn
 HOST-SUFFIX,openaimerge.com,category-ai-chat-!cn
 HOST-SUFFIX,openart.ai,category-ai-chat-!cn
 HOST-SUFFIX,openclaw.ai,category-ai-chat-!cn
@@ -177,6 +178,7 @@ HOST-SUFFIX,sora.com,category-ai-chat-!cn
 HOST-SUFFIX,spicywriter.com,category-ai-chat-!cn
 HOST-SUFFIX,stitch.withgoogle.com,category-ai-chat-!cn
 HOST-SUFFIX,syntx.ai,category-ai-chat-!cn
+HOST-SUFFIX,tabbit.ai,category-ai-chat-!cn
 HOST-SUFFIX,talkai.info,category-ai-chat-!cn
 HOST-SUFFIX,tapnow.ai,category-ai-chat-!cn
 HOST-SUFFIX,themeforest.net,category-ai-chat-!cn

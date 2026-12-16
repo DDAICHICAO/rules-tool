@@ -902,6 +902,7 @@ HOST-SUFFIX,apple.www.letv.com,cn
 HOST-SUFFIX,applogcdn.com,cn
 HOST-SUFFIX,applysquare.com,cn
 HOST-SUFFIX,applysquare.net,cn
+HOST-SUFFIX,appmiaoda.com,cn
 HOST-SUFFIX,appracle.com,cn
 HOST-SUFFIX,appsimg.com,cn
 HOST-SUFFIX,appvipshop.com,cn
@@ -5271,6 +5272,7 @@ HOST-SUFFIX,mnc011.mcc460.pub.3gppnetwork.org,cn
 HOST-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org,cn
 HOST-SUFFIX,mndqlib.net,cn
 HOST-SUFFIX,mnw.cn,cn
+HOST-SUFFIX,moark.com,cn
 HOST-SUFFIX,mob.com,cn
 HOST-SUFFIX,mobads-logs.baidu.com,cn
 HOST-SUFFIX,mobads-pre-config.cdn.bcebos.com,cn
@@ -6666,6 +6668,7 @@ HOST-SUFFIX,t1y5.com,cn
 HOST-SUFFIX,t3go.cn,cn
 HOST-SUFFIX,t8tms.com,cn
 HOST-SUFFIX,t9tms.com,cn
+HOST-SUFFIX,tabbit.com,cn
 HOST-SUFFIX,tacool.com,cn
 HOST-SUFFIX,tadu.com,cn
 HOST-SUFFIX,tai3.cn,cn
