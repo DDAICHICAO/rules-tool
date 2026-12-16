@@ -1,6 +1,6 @@
 # mihomo 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`fbb87d2f0aae`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`345470dac5b0`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.mrs`
 - **支持域名规则类型**：精确、后缀（不含关键词与通用正则）
@@ -37,10 +37,10 @@ rule-providers:
 | `domain/bilibili.mrs` | 53 |
 | `domain/binance.mrs` | 45 |
 | `domain/category-ads-all.mrs` | 916 |
-| `domain/category-ai-chat-!cn.mrs` | 239 |
+| `domain/category-ai-chat-!cn.mrs` | 241 |
 | `domain/category-pt.mrs` | 127 |
 | `domain/cloudflare.mrs` | 76 |
-| `domain/cn.mrs` | 8687 |
+| `domain/cn.mrs` | 8690 |
 | `domain/cursor.mrs` | 5 |
 | `domain/dazn.mrs` | 8 |
 | `domain/deepseek.mrs` | 2 |
@@ -51,7 +51,7 @@ rule-providers:
 | `domain/dropbox.mrs` | 25 |
 | `domain/epicgames.mrs` | 30 |
 | `domain/facebook.mrs` | 397 |
-| `domain/geolocation-!cn.mrs` | 25943 |
+| `domain/geolocation-!cn.mrs` | 25945 |
 | `domain/geolocation-!cn@cn.mrs` | 1121 |
 | `domain/github-copilot.mrs` | 7 |
 | `domain/github.mrs` | 66 |
@@ -71,7 +71,7 @@ rule-providers:
 | `domain/nintendo.mrs` | 124 |
 | `domain/npmjs.mrs` | 3 |
 | `domain/onedrive.mrs` | 11 |
-| `domain/openai.mrs` | 28 |
+| `domain/openai.mrs` | 29 |
 | `domain/oracle.mrs` | 19 |
 | `domain/paypal.mrs` | 245 |
 | `domain/perplexity.mrs` | 5 |
@@ -93,7 +93,7 @@ rule-providers:
 | `domain/xbox.mrs` | 42 |
 | `domain/youtube.mrs` | 179 |
 | `ip/apple.mrs` | 21 |
-| `ip/cn.mrs` | 8471 |
+| `ip/cn.mrs` | 8473 |
 | `ip/google.mrs` | 1067 |
 | `ip/private.mrs` | 18 |
 | `ip/telegram.mrs` | 12 |
