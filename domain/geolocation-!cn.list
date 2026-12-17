@@ -24602,6 +24602,7 @@ HOST,amc.yandex.ru,geolocation-!cn
 HOST,amp-api-edge-lb-cn.itunes-apple.com.akadns.net,geolocation-!cn
 HOST,amp-api-edge-lb.itunes-apple.com.akadns.net,geolocation-!cn
 HOST,amp-api-edge.apps.apple.com,geolocation-!cn
+HOST,amp-api-edge.media.apple.com,geolocation-!cn
 HOST,amp-api-edge.music.apple.com,geolocation-!cn
 HOST,amp-api-search-edge.apps.apple.com,geolocation-!cn
 HOST,amp-api-updates.apps.apple.com,geolocation-!cn
@@ -25480,6 +25481,7 @@ HOST,s5.mzstatic.com,geolocation-!cn
 HOST,sa78gs.wpc.edgecastcdn.net,geolocation-!cn
 HOST,safebrowsing-cache.google.com,geolocation-!cn
 HOST,safebrowsing.googleapis.com,geolocation-!cn
+HOST,sandbox.itunes.apple.com,geolocation-!cn
 HOST,scc-hamivideo.cdn.hinet.net,geolocation-!cn
 HOST,scc.ott.hinet.net,geolocation-!cn
 HOST,scholar.google.ae,geolocation-!cn
