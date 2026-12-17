@@ -1,6 +1,6 @@
 # Egern 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`345470dac5b0`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`a66d7331c93a`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.yaml`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -25,8 +25,8 @@ rules:
 | `domain/anthropic.yaml` | 21 |
 | `domain/apple-intelligence.yaml` | 5 |
 | `domain/apple-tvplus.yaml` | 8 |
-| `domain/apple.yaml` | 1706 |
-| `domain/apple@cn.yaml` | 302 |
+| `domain/apple.yaml` | 1708 |
+| `domain/apple@cn.yaml` | 304 |
 | `domain/bahamut.yaml` | 5 |
 | `domain/bilibili.yaml` | 53 |
 | `domain/binance.yaml` | 45 |
@@ -45,8 +45,8 @@ rules:
 | `domain/dropbox.yaml` | 25 |
 | `domain/epicgames.yaml` | 33 |
 | `domain/facebook.yaml` | 397 |
-| `domain/geolocation-!cn.yaml` | 26102 |
-| `domain/geolocation-!cn@cn.yaml` | 1127 |
+| `domain/geolocation-!cn.yaml` | 26104 |
+| `domain/geolocation-!cn@cn.yaml` | 1129 |
 | `domain/github-copilot.yaml` | 7 |
 | `domain/github.yaml` | 66 |
 | `domain/google-drive.yaml` | 6 |
