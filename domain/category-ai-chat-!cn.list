@@ -17,6 +17,7 @@ HOST-SUFFIX,anythingllm.com,category-ai-chat-!cn
 HOST-SUFFIX,arena.ai,category-ai-chat-!cn
 HOST-SUFFIX,artificialanalysis.ai,category-ai-chat-!cn
 HOST-SUFFIX,bard.google.com,category-ai-chat-!cn
+HOST-SUFFIX,bolt.new,category-ai-chat-!cn
 HOST-SUFFIX,cerebras.ai,category-ai-chat-!cn
 HOST-SUFFIX,chat.com,category-ai-chat-!cn
 HOST-SUFFIX,chatbotclaude.com,category-ai-chat-!cn
@@ -120,6 +121,9 @@ HOST-SUFFIX,langchain.com,category-ai-chat-!cn
 HOST-SUFFIX,liveperson.net,category-ai-chat-!cn
 HOST-SUFFIX,llama.com,category-ai-chat-!cn
 HOST-SUFFIX,lmstudio.ai,category-ai-chat-!cn
+HOST-SUFFIX,lovable.app,category-ai-chat-!cn
+HOST-SUFFIX,lovable.dev,category-ai-chat-!cn
+HOST-SUFFIX,lovableproject.com,category-ai-chat-!cn
 HOST-SUFFIX,lovart.ai,category-ai-chat-!cn
 HOST-SUFFIX,lpsnmedia.net,category-ai-chat-!cn
 HOST-SUFFIX,magnific.com,category-ai-chat-!cn
@@ -177,6 +181,8 @@ HOST-SUFFIX,sider.ai,category-ai-chat-!cn
 HOST-SUFFIX,sora.com,category-ai-chat-!cn
 HOST-SUFFIX,spicywriter.com,category-ai-chat-!cn
 HOST-SUFFIX,stitch.withgoogle.com,category-ai-chat-!cn
+HOST-SUFFIX,suno.ai,category-ai-chat-!cn
+HOST-SUFFIX,suno.com,category-ai-chat-!cn
 HOST-SUFFIX,syntx.ai,category-ai-chat-!cn
 HOST-SUFFIX,tabbit.ai,category-ai-chat-!cn
 HOST-SUFFIX,talkai.info,category-ai-chat-!cn
@@ -187,6 +193,8 @@ HOST-SUFFIX,tripo3d.ai,category-ai-chat-!cn
 HOST-SUFFIX,turn.livekit.cloud,category-ai-chat-!cn
 HOST-SUFFIX,typesafe.ai,category-ai-chat-!cn
 HOST-SUFFIX,undetectable.ai,category-ai-chat-!cn
+HOST-SUFFIX,v0.app,category-ai-chat-!cn
+HOST-SUFFIX,v0.dev,category-ai-chat-!cn
 HOST-SUFFIX,vibes.ai,category-ai-chat-!cn
 HOST-SUFFIX,windsurf.build,category-ai-chat-!cn
 HOST-SUFFIX,windsurf.com,category-ai-chat-!cn
