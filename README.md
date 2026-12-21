@@ -1,6 +1,6 @@
 # sing-box 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`091604b5a3d2`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`e94a158378ed`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.srs`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -46,7 +46,7 @@
 | `domain/dropbox.srs` | 25 |
 | `domain/epicgames.srs` | 33 |
 | `domain/facebook.srs` | 397 |
-| `domain/geolocation-!cn.srs` | 26150 |
+| `domain/geolocation-!cn.srs` | 26151 |
 | `domain/geolocation-!cn@cn.srs` | 1129 |
 | `domain/github-copilot.srs` | 7 |
 | `domain/github.srs` | 66 |
@@ -88,7 +88,7 @@
 | `domain/xbox.srs` | 42 |
 | `domain/youtube.srs` | 179 |
 | `ip/apple.srs` | 21 |
-| `ip/cn.srs` | 8483 |
+| `ip/cn.srs` | 8491 |
 | `ip/google.srs` | 1067 |
 | `ip/private.srs` | 18 |
 | `ip/telegram.srs` | 12 |
