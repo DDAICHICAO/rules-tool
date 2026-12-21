@@ -1,6 +1,6 @@
 # mihomo 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`091604b5a3d2`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`e94a158378ed`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.mrs`
 - **支持域名规则类型**：精确、后缀（不含关键词与通用正则）
@@ -51,7 +51,7 @@ rule-providers:
 | `domain/dropbox.mrs` | 25 |
 | `domain/epicgames.mrs` | 30 |
 | `domain/facebook.mrs` | 397 |
-| `domain/geolocation-!cn.mrs` | 25993 |
+| `domain/geolocation-!cn.mrs` | 25994 |
 | `domain/geolocation-!cn@cn.mrs` | 1123 |
 | `domain/github-copilot.mrs` | 7 |
 | `domain/github.mrs` | 66 |
@@ -93,7 +93,7 @@ rule-providers:
 | `domain/xbox.mrs` | 42 |
 | `domain/youtube.mrs` | 179 |
 | `ip/apple.mrs` | 21 |
-| `ip/cn.mrs` | 8483 |
+| `ip/cn.mrs` | 8491 |
 | `ip/google.mrs` | 1067 |
 | `ip/private.mrs` | 18 |
 | `ip/telegram.mrs` | 12 |
