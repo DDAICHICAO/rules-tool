@@ -1,6 +1,6 @@
 # sing-box 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`2bf866512240`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`b5a7d40b2d85`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.srs`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -30,9 +30,9 @@
 | `domain/apple@cn.srs` | 304 |
 | `domain/bahamut.srs` | 5 |
 | `domain/bilibili.srs` | 53 |
-| `domain/binance.srs` | 45 |
+| `domain/binance.srs` | 46 |
 | `domain/category-ads-all.srs` | 917 |
-| `domain/category-ai-chat-!cn.srs` | 251 |
+| `domain/category-ai-chat-!cn.srs` | 254 |
 | `domain/category-pt.srs` | 127 |
 | `domain/cloudflare.srs` | 76 |
 | `domain/cn.srs` | 8702 |
@@ -46,13 +46,13 @@
 | `domain/dropbox.srs` | 25 |
 | `domain/epicgames.srs` | 33 |
 | `domain/facebook.srs` | 397 |
-| `domain/geolocation-!cn.srs` | 26151 |
+| `domain/geolocation-!cn.srs` | 26159 |
 | `domain/geolocation-!cn@cn.srs` | 1129 |
 | `domain/github-copilot.srs` | 7 |
 | `domain/github.srs` | 66 |
 | `domain/google-drive.srs` | 6 |
-| `domain/google-gemini.srs` | 58 |
-| `domain/google.srs` | 1136 |
+| `domain/google-gemini.srs` | 61 |
+| `domain/google.srs` | 1139 |
 | `domain/google@cn.srs` | 126 |
 | `domain/hbo.srs` | 65 |
 | `domain/hulu.srs` | 48 |
@@ -74,7 +74,7 @@
 | `domain/playstation.srs` | 5 |
 | `domain/primevideo.srs` | 24 |
 | `domain/private.srs` | 133 |
-| `domain/reddit.srs` | 12 |
+| `domain/reddit.srs` | 13 |
 | `domain/speedtest.srs` | 21 |
 | `domain/spotify.srs` | 28 |
 | `domain/steam.srs` | 61 |
@@ -88,7 +88,7 @@
 | `domain/xbox.srs` | 42 |
 | `domain/youtube.srs` | 179 |
 | `ip/apple.srs` | 21 |
-| `ip/cn.srs` | 8723 |
+| `ip/cn.srs` | 8724 |
 | `ip/google.srs` | 1101 |
 | `ip/private.srs` | 18 |
 | `ip/telegram.srs` | 12 |
