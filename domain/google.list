@@ -21,10 +21,9 @@ HOST-SUFFIX,advertiserscommunity.com,google
 HOST-SUFFIX,adwords-community.com,google
 HOST-SUFFIX,adwords.com,google
 HOST-SUFFIX,adwordsexpress.com,google
+HOST-SUFFIX,ai.dev,google
+HOST-SUFFIX,ai.google.dev,google
 HOST-SUFFIX,ai.studio,google
-HOST-SUFFIX,aicode.googleapis.com,google
-HOST-SUFFIX,aida.googleapis.com,google
-HOST-SUFFIX,aisandbox-pa.googleapis.com,google
 HOST-SUFFIX,aistudio.google.com,google
 HOST-SUFFIX,analytics-alv.google.com,google
 HOST-SUFFIX,android,google
@@ -220,13 +219,11 @@ HOST-SUFFIX,g.page,google
 HOST-SUFFIX,gateway.dev,google
 HOST-SUFFIX,gbiz,google
 HOST-SUFFIX,gcr.io,google
-HOST-SUFFIX,geller-pa.googleapis.com,google
 HOST-SUFFIX,gemini.google,google
 HOST-SUFFIX,gemini.google.com,google
 HOST-SUFFIX,gemini.gstatic.com,google
 HOST-SUFFIX,gemma.ai,google
 HOST-SUFFIX,generativeai.google,google
-HOST-SUFFIX,generativelanguage.googleapis.com,google
 HOST-SUFFIX,gerritcodereview.com,google
 HOST-SUFFIX,get.app,google
 HOST-SUFFIX,get.dev,google
@@ -563,7 +560,6 @@ HOST-SUFFIX,keytransparency.foo,google
 HOST-SUFFIX,keytransparency.org,google
 HOST-SUFFIX,labs.google,google
 HOST-SUFFIX,labs.google.com,google
-HOST-SUFFIX,labstailwind.pa.googleapis.com,google
 HOST-SUFFIX,lanternal.com,google
 HOST-SUFFIX,like.com,google
 HOST-SUFFIX,madewithcode.com,google
@@ -625,7 +621,6 @@ HOST-SUFFIX,polymer-project.org,google
 HOST-SUFFIX,polymerproject.org,google
 HOST-SUFFIX,postini.com,google
 HOST-SUFFIX,privacysandbox.com,google
-HOST-SUFFIX,proactivebackend-pa.googleapis.com,google
 HOST-SUFFIX,projectara.com,google
 HOST-SUFFIX,projectbaseline.com,google
 HOST-SUFFIX,pub.dev,google
@@ -636,7 +631,6 @@ HOST-SUFFIX,quiksee.com,google
 HOST-SUFFIX,registry.google,google
 HOST-SUFFIX,revolv.com,google
 HOST-SUFFIX,ridepenguin.com,google
-HOST-SUFFIX,robinfrontend-pa.googleapis.com,google
 HOST-SUFFIX,run.app,google
 HOST-SUFFIX,savethedate.foo,google
 HOST-SUFFIX,saynow.com,google
@@ -891,13 +885,17 @@ HOST,2mdn-cn.net,google
 HOST,2mdn.net,google
 HOST,admob-cn.com,google
 HOST,adservice.google.com,google
-HOST,ai.google.dev,google
 HOST,aicode.clients.google.com,google
 HOST,aicode.clients6.google.com,google
+HOST,aicode.googleapis.com,google
+HOST,aida.googleapis.com,google
+HOST,aisandbox-pa.googleapis.com,google
 HOST,alkalicore-pa.clients.google.com,google
 HOST,alkalicore-pa.clients6.google.com,google
 HOST,alkalimakersuite-pa.clients.google.com,google
 HOST,alkalimakersuite-pa.clients6.google.com,google
+HOST,alkalimakersuiteapplets.pa.clients.google.com,google
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,google
 HOST,alt1-mtalk.google.com,google
 HOST,alt2-mtalk.google.com,google
 HOST,alt3-mtalk.google.com,google
@@ -972,8 +970,10 @@ HOST,g0.gstatic.com,google
 HOST,g1.gstatic.com,google
 HOST,g2.gstatic.com,google
 HOST,g3.gstatic.com,google
+HOST,geller-pa.googleapis.com,google
 HOST,geminiweb-pa.clients.google.com,google
 HOST,geminiweb-pa.clients6.google.com,google
+HOST,generativelanguage.googleapis.com,google
 HOST,gonglchuangl.net,google
 HOST,gongyichuangyi.net,google
 HOST,google-analytics-cn.com,google
@@ -1001,6 +1001,7 @@ HOST,gstaticadssl.l.google.com,google
 HOST,gtm.oasisfeng.com,google
 HOST,i.pki.goog,google
 HOST,imasdk.googleapis.com,google
+HOST,labstailwind.pa.googleapis.com,google
 HOST,mtalk-dev.google.com,google
 HOST,mtalk-staging.google.com,google
 HOST,mtalk.google.com,google
@@ -1014,6 +1015,7 @@ HOST,performanceparameters.googleapis.com,google
 HOST,pki-goog.l.google.com,google
 HOST,pki.google.com,google
 HOST,preprod-publicca.googleapis.com,google
+HOST,proactivebackend-pa.googleapis.com,google
 HOST,prod-controlbe.floonet.goog,google
 HOST,prod-databe.floonet.goog,google
 HOST,prod.databe.floonet.goog,google
@@ -1033,6 +1035,7 @@ HOST,redirector.gvt1.com,google
 HOST,redirector.offline-maps.gvt1.com,google
 HOST,redirector.snap.gvt1.com,google
 HOST,redirector.xn--ngstr-lra8j.com,google
+HOST,robinfrontend-pa.googleapis.com,google
 HOST,safebrowsing-cache.google.com,google
 HOST,safebrowsing.googleapis.com,google
 HOST,scholar.google.ae,google

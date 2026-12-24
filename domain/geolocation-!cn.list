@@ -1011,14 +1011,14 @@ HOST-SUFFIX,ai-bank.ru,geolocation-!cn
 HOST-SUFFIX,ai-robotics.gmo,geolocation-!cn
 HOST-SUFFIX,ai-sdk.dev,geolocation-!cn
 HOST-SUFFIX,ai-web3.gmo,geolocation-!cn
+HOST-SUFFIX,ai.dev,geolocation-!cn
+HOST-SUFFIX,ai.google.dev,geolocation-!cn
 HOST-SUFFIX,ai.meta.com,geolocation-!cn
 HOST-SUFFIX,ai.studio,geolocation-!cn
 HOST-SUFFIX,ai7995.site,geolocation-!cn
 HOST-SUFFIX,ai91porn.cc,geolocation-!cn
 HOST-SUFFIX,aiaa.org,geolocation-!cn
 HOST-SUFFIX,aiasahi.jp,geolocation-!cn
-HOST-SUFFIX,aicode.googleapis.com,geolocation-!cn
-HOST-SUFFIX,aida.googleapis.com,geolocation-!cn
 HOST-SUFFIX,aidemos.meta.com,geolocation-!cn
 HOST-SUFFIX,aimei133.com,geolocation-!cn
 HOST-SUFFIX,aimsciences.org,geolocation-!cn
@@ -1163,7 +1163,6 @@ HOST-SUFFIX,airwick.sk,geolocation-!cn
 HOST-SUFFIX,airwick.tv,geolocation-!cn
 HOST-SUFFIX,airwick.us,geolocation-!cn
 HOST-SUFFIX,airwickarabia.com,geolocation-!cn
-HOST-SUFFIX,aisandbox-pa.googleapis.com,geolocation-!cn
 HOST-SUFFIX,aisejushi.com,geolocation-!cn
 HOST-SUFFIX,aishegw.com,geolocation-!cn
 HOST-SUFFIX,aistudio.google.com,geolocation-!cn
@@ -3569,6 +3568,7 @@ HOST-SUFFIX,binance.us,geolocation-!cn
 HOST-SUFFIX,binance.vision,geolocation-!cn
 HOST-SUFFIX,binanceapi.com,geolocation-!cn
 HOST-SUFFIX,binancecnt.com,geolocation-!cn
+HOST-SUFFIX,binancefuture.com,geolocation-!cn
 HOST-SUFFIX,binanceru.net,geolocation-!cn
 HOST-SUFFIX,binancezh.be,geolocation-!cn
 HOST-SUFFIX,binancezh.biz,geolocation-!cn
@@ -6246,6 +6246,7 @@ HOST-SUFFIX,delltechnologies.com,geolocation-!cn
 HOST-SUFFIX,delltechnologies.com.cn,geolocation-!cn
 HOST-SUFFIX,delltechnologiescapital.com,geolocation-!cn
 HOST-SUFFIX,delltechnologiesworld.com,geolocation-!cn
+HOST-SUFFIX,delta-dubbing.online,geolocation-!cn
 HOST-SUFFIX,deltacredit.ru,geolocation-!cn
 HOST-SUFFIX,deluxe.com.hk,geolocation-!cn
 HOST-SUFFIX,delvenetworks.com,geolocation-!cn
@@ -9268,7 +9269,6 @@ HOST-SUFFIX,gekkan-bushi.com,geolocation-!cn
 HOST-SUFFIX,gelbooru.com,geolocation-!cn
 HOST-SUFFIX,gelbooru.me,geolocation-!cn
 HOST-SUFFIX,gelbooru.wjcodes.com,geolocation-!cn
-HOST-SUFFIX,geller-pa.googleapis.com,geolocation-!cn
 HOST-SUFFIX,gemfire.net,geolocation-!cn
 HOST-SUFFIX,gemfury.com,geolocation-!cn
 HOST-SUFFIX,gemini.com,geolocation-!cn
@@ -9281,7 +9281,6 @@ HOST-SUFFIX,gen.lib.rus.ec,geolocation-!cn
 HOST-SUFFIX,genbank.ru,geolocation-!cn
 HOST-SUFFIX,gendai.net,geolocation-!cn
 HOST-SUFFIX,generativeai.google,geolocation-!cn
-HOST-SUFFIX,generativelanguage.googleapis.com,geolocation-!cn
 HOST-SUFFIX,genetic-technologies.am,geolocation-!cn
 HOST-SUFFIX,geneticconstructor.com,geolocation-!cn
 HOST-SUFFIX,geng8cn.xyz,geolocation-!cn
@@ -12983,7 +12982,6 @@ HOST-SUFFIX,la-mama.ru,geolocation-!cn
 HOST-SUFFIX,labo.wovs.tk,geolocation-!cn
 HOST-SUFFIX,labs.google,geolocation-!cn
 HOST-SUFFIX,labs.google.com,geolocation-!cn
-HOST-SUFFIX,labstailwind.pa.googleapis.com,geolocation-!cn
 HOST-SUFFIX,lacomics.org,geolocation-!cn
 HOST-SUFFIX,ladies.com,geolocation-!cn
 HOST-SUFFIX,ladsp.com,geolocation-!cn
@@ -17800,7 +17798,6 @@ HOST-SUFFIX,privatevoyeurvideos.com,geolocation-!cn
 HOST-SUFFIX,privilege.hk,geolocation-!cn
 HOST-SUFFIX,privilege.tw,geolocation-!cn
 HOST-SUFFIX,prizrak.app,geolocation-!cn
-HOST-SUFFIX,proactivebackend-pa.googleapis.com,geolocation-!cn
 HOST-SUFFIX,proctoscopeexam.com,geolocation-!cn
 HOST-SUFFIX,prod-my.games,geolocation-!cn
 HOST-SUFFIX,prod.service.minerva.devices.a2z.com,geolocation-!cn
@@ -18303,6 +18300,7 @@ HOST-SUFFIX,redditmedia.com,geolocation-!cn
 HOST-SUFFIX,redditspace.com,geolocation-!cn
 HOST-SUFFIX,redditstatic.com,geolocation-!cn
 HOST-SUFFIX,redditstatus.com,geolocation-!cn
+HOST-SUFFIX,reddituploads.com,geolocation-!cn
 HOST-SUFFIX,redfaptube.com,geolocation-!cn
 HOST-SUFFIX,redgifs.com,geolocation-!cn
 HOST-SUFFIX,redhat.com,geolocation-!cn
@@ -18465,7 +18463,6 @@ HOST-SUFFIX,ro-blox.com,geolocation-!cn
 HOST-SUFFIX,ro89.com,geolocation-!cn
 HOST-SUFFIX,road-crew.com,geolocation-!cn
 HOST-SUFFIX,roadblocks.com,geolocation-!cn
-HOST-SUFFIX,robinfrontend-pa.googleapis.com,geolocation-!cn
 HOST-SUFFIX,roblocks.com,geolocation-!cn
 HOST-SUFFIX,roblox-api.arkoselabs.com,geolocation-!cn
 HOST-SUFFIX,roblox.ca,geolocation-!cn
@@ -21845,6 +21842,7 @@ HOST-SUFFIX,venmo.org,geolocation-!cn
 HOST-SUFFIX,veporn.com,geolocation-!cn
 HOST-SUFFIX,vepornhd.club,geolocation-!cn
 HOST-SUFFIX,veporno.net,geolocation-!cn
+HOST-SUFFIX,vercel-analytics.com,geolocation-!cn
 HOST-SUFFIX,vercel-dns.com,geolocation-!cn
 HOST-SUFFIX,vercel-insights.com,geolocation-!cn
 HOST-SUFFIX,vercel-status.com,geolocation-!cn
@@ -21854,6 +21852,7 @@ HOST-SUFFIX,vercel.blog,geolocation-!cn
 HOST-SUFFIX,vercel.com,geolocation-!cn
 HOST-SUFFIX,vercel.dev,geolocation-!cn
 HOST-SUFFIX,vercel.events,geolocation-!cn
+HOST-SUFFIX,vercel.link,geolocation-!cn
 HOST-SUFFIX,vercel.live,geolocation-!cn
 HOST-SUFFIX,vercel.pub,geolocation-!cn
 HOST-SUFFIX,vercel.sh,geolocation-!cn
@@ -24627,14 +24626,18 @@ HOST,advk.vk.ru,geolocation-!cn
 HOST,afa7f374f51cc8991.awsglobalaccelerator.com,geolocation-!cn
 HOST,agb9r0ad.qllfkl.com,geolocation-!cn
 HOST,agency-adv.ozon.ru,geolocation-!cn
-HOST,ai.google.dev,geolocation-!cn
 HOST,aicode.clients.google.com,geolocation-!cn
 HOST,aicode.clients6.google.com,geolocation-!cn
+HOST,aicode.googleapis.com,geolocation-!cn
+HOST,aida.googleapis.com,geolocation-!cn
+HOST,aisandbox-pa.googleapis.com,geolocation-!cn
 HOST,alibaba.cdn.steampipe.steamcontent.com,geolocation-!cn
 HOST,alkalicore-pa.clients.google.com,geolocation-!cn
 HOST,alkalicore-pa.clients6.google.com,geolocation-!cn
 HOST,alkalimakersuite-pa.clients.google.com,geolocation-!cn
 HOST,alkalimakersuite-pa.clients6.google.com,geolocation-!cn
+HOST,alkalimakersuiteapplets.pa.clients.google.com,geolocation-!cn
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,geolocation-!cn
 HOST,alt-r.my.com,geolocation-!cn
 HOST,alt1-mtalk.google.com,geolocation-!cn
 HOST,alt2-mtalk.google.com,geolocation-!cn
@@ -25049,8 +25052,10 @@ HOST,g3.gstatic.com,geolocation-!cn
 HOST,gamedownloads-rockstargames-com.akamaized.net,geolocation-!cn
 HOST,gamer-cds.cdn.hinet.net,geolocation-!cn
 HOST,gamer2-cds.cdn.hinet.net,geolocation-!cn
+HOST,geller-pa.googleapis.com,geolocation-!cn
 HOST,geminiweb-pa.clients.google.com,geolocation-!cn
 HOST,geminiweb-pa.clients6.google.com,geolocation-!cn
+HOST,generativelanguage.googleapis.com,geolocation-!cn
 HOST,gigabyte2.azureedge.net,geolocation-!cn
 HOST,github-api.arkoselabs.com,geolocation-!cn
 HOST,github-cloud.s3.amazonaws.com,geolocation-!cn
@@ -25212,6 +25217,7 @@ HOST,ksn-url-geo.kaspersky-labs.com,geolocation-!cn
 HOST,ksn-url.geoksn.kaspersky.com,geolocation-!cn
 HOST,ksn-verdict-geo.kaspersky-labs.com,geolocation-!cn
 HOST,ksn-verdict.geoksn.kaspersky.com,geolocation-!cn
+HOST,labstailwind.pa.googleapis.com,geolocation-!cn
 HOST,lastfm-img.freetls.fastly.net,geolocation-!cn
 HOST,lastfm.freetls.fastly.net,geolocation-!cn
 HOST,lazer.ppy.sh,geolocation-!cn
@@ -25408,6 +25414,7 @@ HOST,pplx-res.cloudinary.com,geolocation-!cn
 HOST,practivate.adobe.com,geolocation-!cn
 HOST,prd-priconne-redive.akamaized.net,geolocation-!cn
 HOST,preprod-publicca.googleapis.com,geolocation-!cn
+HOST,proactivebackend-pa.googleapis.com,geolocation-!cn
 HOST,probe.siri.apple.com,geolocation-!cn
 HOST,prod-controlbe.floonet.goog,geolocation-!cn
 HOST,prod-databe.floonet.goog,geolocation-!cn
@@ -25472,6 +25479,7 @@ HOST,reklama.mail.ru,geolocation-!cn
 HOST,report.ap.yandex-net.ru,geolocation-!cn
 HOST,rink.hockeyapp.net,geolocation-!cn
 HOST,riotgamespatcher-a.akamaihd.net,geolocation-!cn
+HOST,robinfrontend-pa.googleapis.com,geolocation-!cn
 HOST,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com,geolocation-!cn
 HOST,roblox-poc.global.ssl.fastly.net,geolocation-!cn
 HOST,robloxcorp.s.llnwi.net,geolocation-!cn
