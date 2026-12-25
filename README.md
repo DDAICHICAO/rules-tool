@@ -1,6 +1,6 @@
 # sing-box 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`b5a7d40b2d85`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`2c22408bf551`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.srs`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -35,7 +35,7 @@
 | `domain/category-ai-chat-!cn.srs` | 254 |
 | `domain/category-pt.srs` | 127 |
 | `domain/cloudflare.srs` | 76 |
-| `domain/cn.srs` | 8702 |
+| `domain/cn.srs` | 8704 |
 | `domain/cursor.srs` | 5 |
 | `domain/dazn.srs` | 8 |
 | `domain/deepseek.srs` | 2 |
@@ -88,7 +88,7 @@
 | `domain/xbox.srs` | 42 |
 | `domain/youtube.srs` | 179 |
 | `ip/apple.srs` | 21 |
-| `ip/cn.srs` | 8723 |
+| `ip/cn.srs` | 8849 |
 | `ip/google.srs` | 1101 |
 | `ip/private.srs` | 18 |
 | `ip/telegram.srs` | 12 |
