@@ -1,6 +1,6 @@
 # mihomo 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`b5a7d40b2d85`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`2c22408bf551`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.mrs`
 - **支持域名规则类型**：精确、后缀（不含关键词与通用正则）
@@ -40,7 +40,7 @@ rule-providers:
 | `domain/category-ai-chat-!cn.mrs` | 253 |
 | `domain/category-pt.mrs` | 127 |
 | `domain/cloudflare.mrs` | 76 |
-| `domain/cn.mrs` | 8699 |
+| `domain/cn.mrs` | 8701 |
 | `domain/cursor.mrs` | 5 |
 | `domain/dazn.mrs` | 8 |
 | `domain/deepseek.mrs` | 2 |
@@ -93,7 +93,7 @@ rule-providers:
 | `domain/xbox.mrs` | 42 |
 | `domain/youtube.mrs` | 179 |
 | `ip/apple.mrs` | 21 |
-| `ip/cn.mrs` | 8723 |
+| `ip/cn.mrs` | 8849 |
 | `ip/google.mrs` | 1101 |
 | `ip/private.mrs` | 18 |
 | `ip/telegram.mrs` | 12 |
