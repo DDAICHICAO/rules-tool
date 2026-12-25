@@ -1,6 +1,6 @@
 # Egern 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`b5a7d40b2d85`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`2c22408bf551`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.yaml`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -34,7 +34,7 @@ rules:
 | `domain/category-ai-chat-!cn.yaml` | 254 |
 | `domain/category-pt.yaml` | 127 |
 | `domain/cloudflare.yaml` | 76 |
-| `domain/cn.yaml` | 8702 |
+| `domain/cn.yaml` | 8704 |
 | `domain/cursor.yaml` | 5 |
 | `domain/dazn.yaml` | 8 |
 | `domain/deepseek.yaml` | 2 |
@@ -87,7 +87,7 @@ rules:
 | `domain/xbox.yaml` | 42 |
 | `domain/youtube.yaml` | 179 |
 | `ip/apple.yaml` | 21 |
-| `ip/cn.yaml` | 8723 |
+| `ip/cn.yaml` | 8849 |
 | `ip/google.yaml` | 1101 |
 | `ip/private.yaml` | 18 |
 | `ip/telegram.yaml` | 12 |
