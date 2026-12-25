@@ -1,6 +1,6 @@
 # Surge 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`b5a7d40b2d85`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`2c22408bf551`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.list`
 - **支持域名规则类型**：精确、后缀、关键词（不含正则）
@@ -31,7 +31,7 @@ RULE-SET,https://raw.githubusercontent.com/DDAICHICAO/rules-tool/surge/domain/ge
 | `domain/category-ai-chat-!cn.list` | 253 |
 | `domain/category-pt.list` | 127 |
 | `domain/cloudflare.list` | 76 |
-| `domain/cn.list` | 8699 |
+| `domain/cn.list` | 8701 |
 | `domain/cursor.list` | 5 |
 | `domain/dazn.list` | 8 |
 | `domain/deepseek.list` | 2 |
@@ -84,7 +84,7 @@ RULE-SET,https://raw.githubusercontent.com/DDAICHICAO/rules-tool/surge/domain/ge
 | `domain/xbox.list` | 42 |
 | `domain/youtube.list` | 179 |
 | `ip/apple.list` | 21 |
-| `ip/cn.list` | 8723 |
+| `ip/cn.list` | 8849 |
 | `ip/google.list` | 1101 |
 | `ip/private.list` | 18 |
 | `ip/telegram.list` | 12 |
