@@ -1,6 +1,6 @@
 # mihomo 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`2c22408bf551`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5343d81a067f`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.mrs`
 - **支持域名规则类型**：精确、后缀（不含关键词与通用正则）
@@ -36,8 +36,8 @@ rule-providers:
 | `domain/bahamut.mrs` | 5 |
 | `domain/bilibili.mrs` | 53 |
 | `domain/binance.mrs` | 46 |
-| `domain/category-ads-all.mrs` | 916 |
-| `domain/category-ai-chat-!cn.mrs` | 253 |
+| `domain/category-ads-all.mrs` | 917 |
+| `domain/category-ai-chat-!cn.mrs` | 255 |
 | `domain/category-pt.mrs` | 127 |
 | `domain/cloudflare.mrs` | 76 |
 | `domain/cn.mrs` | 8701 |
@@ -51,13 +51,13 @@ rule-providers:
 | `domain/dropbox.mrs` | 25 |
 | `domain/epicgames.mrs` | 30 |
 | `domain/facebook.mrs` | 397 |
-| `domain/geolocation-!cn.mrs` | 26002 |
+| `domain/geolocation-!cn.mrs` | 26022 |
 | `domain/geolocation-!cn@cn.mrs` | 1123 |
 | `domain/github-copilot.mrs` | 7 |
 | `domain/github.mrs` | 66 |
 | `domain/google-drive.mrs` | 6 |
-| `domain/google-gemini.mrs` | 61 |
-| `domain/google.mrs` | 1137 |
+| `domain/google-gemini.mrs` | 63 |
+| `domain/google.mrs` | 1154 |
 | `domain/google@cn.mrs` | 124 |
 | `domain/hbo.mrs` | 65 |
 | `domain/hulu.mrs` | 48 |
@@ -84,16 +84,16 @@ rule-providers:
 | `domain/spotify.mrs` | 28 |
 | `domain/steam.mrs` | 61 |
 | `domain/steam@cn.mrs` | 18 |
-| `domain/telegram.mrs` | 21 |
+| `domain/telegram.mrs` | 22 |
 | `domain/tiktok.mrs` | 40 |
 | `domain/twitch.mrs` | 35 |
-| `domain/twitter.mrs` | 24 |
+| `domain/twitter.mrs` | 25 |
 | `domain/whatsapp.mrs` | 11 |
 | `domain/xai.mrs` | 5 |
 | `domain/xbox.mrs` | 42 |
-| `domain/youtube.mrs` | 179 |
+| `domain/youtube.mrs` | 194 |
 | `ip/apple.mrs` | 21 |
-| `ip/cn.mrs` | 8513 |
+| `ip/cn.mrs` | 8481 |
 | `ip/google.mrs` | 1101 |
 | `ip/private.mrs` | 18 |
 | `ip/telegram.mrs` | 12 |
