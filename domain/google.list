@@ -644,6 +644,7 @@ HOST-SUFFIX,solveforx.com,google
 HOST-SUFFIX,stadia.dev,google
 HOST-SUFFIX,stcroixmosquito.com,google
 HOST-SUFFIX,stcroixmosquitoproject.com,google
+HOST-SUFFIX,stitch.google.com,google
 HOST-SUFFIX,stitch.withgoogle.com,google
 HOST-SUFFIX,studywatchbyverily.com,google
 HOST-SUFFIX,studywatchbyverily.org,google
@@ -686,7 +687,6 @@ HOST-SUFFIX,webrtc.org,google
 HOST-SUFFIX,weltweitwachsen.de,google
 HOST-SUFFIX,whatbrowser.org,google
 HOST-SUFFIX,whats.new,google
-HOST-SUFFIX,wide-youtube.l.google.com,google
 HOST-SUFFIX,widevine.com,google
 HOST-SUFFIX,withgoogle.com,google
 HOST-SUFFIX,withyoutube.com,google
@@ -712,7 +712,6 @@ HOST-SUFFIX,youtu.be,google
 HOST-SUFFIX,youtube,google
 HOST-SUFFIX,youtube-3rd-party.com,google
 HOST-SUFFIX,youtube-nocookie.com,google
-HOST-SUFFIX,youtube-ui.l.google.com,google
 HOST-SUFFIX,youtube.ae,google
 HOST-SUFFIX,youtube.al,google
 HOST-SUFFIX,youtube.am,google
@@ -736,11 +735,16 @@ HOST-SUFFIX,youtube.co.hu,google
 HOST-SUFFIX,youtube.co.id,google
 HOST-SUFFIX,youtube.co.il,google
 HOST-SUFFIX,youtube.co.in,google
+HOST-SUFFIX,youtube.co.it,google
 HOST-SUFFIX,youtube.co.jp,google
 HOST-SUFFIX,youtube.co.ke,google
 HOST-SUFFIX,youtube.co.kr,google
 HOST-SUFFIX,youtube.co.ma,google
+HOST-SUFFIX,youtube.co.me,google
+HOST-SUFFIX,youtube.co.ni,google
+HOST-SUFFIX,youtube.co.nl,google
 HOST-SUFFIX,youtube.co.nz,google
+HOST-SUFFIX,youtube.co.rs,google
 HOST-SUFFIX,youtube.co.th,google
 HOST-SUFFIX,youtube.co.tz,google
 HOST-SUFFIX,youtube.co.ug,google
@@ -758,6 +762,7 @@ HOST-SUFFIX,youtube.com.bo,google
 HOST-SUFFIX,youtube.com.br,google
 HOST-SUFFIX,youtube.com.by,google
 HOST-SUFFIX,youtube.com.co,google
+HOST-SUFFIX,youtube.com.cy,google
 HOST-SUFFIX,youtube.com.do,google
 HOST-SUFFIX,youtube.com.ec,google
 HOST-SUFFIX,youtube.com.ee,google
@@ -771,6 +776,7 @@ HOST-SUFFIX,youtube.com.hn,google
 HOST-SUFFIX,youtube.com.hr,google
 HOST-SUFFIX,youtube.com.jm,google
 HOST-SUFFIX,youtube.com.jo,google
+HOST-SUFFIX,youtube.com.kh,google
 HOST-SUFFIX,youtube.com.kw,google
 HOST-SUFFIX,youtube.com.lb,google
 HOST-SUFFIX,youtube.com.lv,google
@@ -803,17 +809,19 @@ HOST-SUFFIX,youtube.cr,google
 HOST-SUFFIX,youtube.cz,google
 HOST-SUFFIX,youtube.de,google
 HOST-SUFFIX,youtube.dk,google
+HOST-SUFFIX,youtube.ec,google
 HOST-SUFFIX,youtube.ee,google
 HOST-SUFFIX,youtube.es,google
 HOST-SUFFIX,youtube.fi,google
 HOST-SUFFIX,youtube.fr,google
 HOST-SUFFIX,youtube.ge,google
-HOST-SUFFIX,youtube.googleapis.com,google
 HOST-SUFFIX,youtube.gr,google
 HOST-SUFFIX,youtube.gt,google
 HOST-SUFFIX,youtube.hk,google
+HOST-SUFFIX,youtube.hn,google
 HOST-SUFFIX,youtube.hr,google
 HOST-SUFFIX,youtube.hu,google
+HOST-SUFFIX,youtube.id,google
 HOST-SUFFIX,youtube.ie,google
 HOST-SUFFIX,youtube.in,google
 HOST-SUFFIX,youtube.iq,google
@@ -824,6 +832,7 @@ HOST-SUFFIX,youtube.jp,google
 HOST-SUFFIX,youtube.kr,google
 HOST-SUFFIX,youtube.kz,google
 HOST-SUFFIX,youtube.la,google
+HOST-SUFFIX,youtube.li,google
 HOST-SUFFIX,youtube.lk,google
 HOST-SUFFIX,youtube.lt,google
 HOST-SUFFIX,youtube.lu,google
@@ -865,8 +874,8 @@ HOST-SUFFIX,youtube.ua,google
 HOST-SUFFIX,youtube.ug,google
 HOST-SUFFIX,youtube.uy,google
 HOST-SUFFIX,youtube.vn,google
+HOST-SUFFIX,youtubebrandcast.com,google
 HOST-SUFFIX,youtubeeducation.com,google
-HOST-SUFFIX,youtubeembeddedplayer.googleapis.com,google
 HOST-SUFFIX,youtubefanfest.com,google
 HOST-SUFFIX,youtubegaming.com,google
 HOST-SUFFIX,youtubego.co.id,google
@@ -875,9 +884,10 @@ HOST-SUFFIX,youtubego.com,google
 HOST-SUFFIX,youtubego.com.br,google
 HOST-SUFFIX,youtubego.id,google
 HOST-SUFFIX,youtubego.in,google
-HOST-SUFFIX,youtubei.googleapis.com,google
 HOST-SUFFIX,youtubekids.com,google
 HOST-SUFFIX,youtubemobilesupport.com,google
+HOST-SUFFIX,youtubemusic.com,google
+HOST-SUFFIX,youtubetv.com,google
 HOST-SUFFIX,yt.be,google
 HOST-SUFFIX,ytimg.com,google
 HOST-SUFFIX,zukunftswerkstatt.de,google
@@ -1001,6 +1011,7 @@ HOST,gstaticadssl.l.google.com,google
 HOST,gtm.oasisfeng.com,google
 HOST,i.pki.goog,google
 HOST,imasdk.googleapis.com,google
+HOST,jnn-pa.googleapis.com,google
 HOST,labstailwind.pa.googleapis.com,google
 HOST,mtalk-dev.google.com,google
 HOST,mtalk-staging.google.com,google
@@ -1120,6 +1131,7 @@ HOST,ssl.gstatic.com,google
 HOST,staging-controlbe.floonet.goog,google
 HOST,staging-databe.floonet.goog,google
 HOST,staging.databe.floonet.goog,google
+HOST,stitch.googleapis.com,google
 HOST,tac.googleapis.com,google
 HOST,tools.google.com,google
 HOST,update.crashlytics.com,google
@@ -1127,6 +1139,7 @@ HOST,update.googleapis.com,google
 HOST,wear.googleapis.com,google
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,google
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,google
+HOST,wide-youtube.l.google.com,google
 HOST,www-google-analytics.l.google.com,google
 HOST,www-googletagmanager.l.google.com,google
 HOST,www.destinationurl.com,google
@@ -1134,4 +1147,8 @@ HOST,www.gstatic.com,google
 HOST,www.pxcc.com,google
 HOST,www.recaptcha-cn.net,google
 HOST,www.recaptcha.net,google
+HOST,youtube-ui.l.google.com,google
+HOST,youtube.googleapis.com,google
+HOST,youtubeembeddedplayer.googleapis.com,google
+HOST,youtubei.googleapis.com,google
 HOST,yt3.googleusercontent.com,google
