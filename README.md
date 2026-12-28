@@ -1,6 +1,6 @@
 # Egern 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`2c22408bf551`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5343d81a067f`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.yaml`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -30,8 +30,8 @@ rules:
 | `domain/bahamut.yaml` | 5 |
 | `domain/bilibili.yaml` | 53 |
 | `domain/binance.yaml` | 46 |
-| `domain/category-ads-all.yaml` | 917 |
-| `domain/category-ai-chat-!cn.yaml` | 254 |
+| `domain/category-ads-all.yaml` | 918 |
+| `domain/category-ai-chat-!cn.yaml` | 256 |
 | `domain/category-pt.yaml` | 127 |
 | `domain/cloudflare.yaml` | 76 |
 | `domain/cn.yaml` | 8704 |
@@ -45,13 +45,13 @@ rules:
 | `domain/dropbox.yaml` | 25 |
 | `domain/epicgames.yaml` | 33 |
 | `domain/facebook.yaml` | 397 |
-| `domain/geolocation-!cn.yaml` | 26159 |
+| `domain/geolocation-!cn.yaml` | 26179 |
 | `domain/geolocation-!cn@cn.yaml` | 1129 |
 | `domain/github-copilot.yaml` | 7 |
 | `domain/github.yaml` | 66 |
 | `domain/google-drive.yaml` | 6 |
-| `domain/google-gemini.yaml` | 61 |
-| `domain/google.yaml` | 1139 |
+| `domain/google-gemini.yaml` | 63 |
+| `domain/google.yaml` | 1156 |
 | `domain/google@cn.yaml` | 126 |
 | `domain/hbo.yaml` | 65 |
 | `domain/hulu.yaml` | 48 |
@@ -78,16 +78,16 @@ rules:
 | `domain/spotify.yaml` | 28 |
 | `domain/steam.yaml` | 61 |
 | `domain/steam@cn.yaml` | 18 |
-| `domain/telegram.yaml` | 21 |
+| `domain/telegram.yaml` | 22 |
 | `domain/tiktok.yaml` | 40 |
 | `domain/twitch.yaml` | 35 |
-| `domain/twitter.yaml` | 24 |
+| `domain/twitter.yaml` | 25 |
 | `domain/whatsapp.yaml` | 11 |
 | `domain/xai.yaml` | 5 |
 | `domain/xbox.yaml` | 42 |
-| `domain/youtube.yaml` | 179 |
+| `domain/youtube.yaml` | 194 |
 | `ip/apple.yaml` | 21 |
-| `ip/cn.yaml` | 8513 |
+| `ip/cn.yaml` | 8481 |
 | `ip/google.yaml` | 1101 |
 | `ip/private.yaml` | 18 |
 | `ip/telegram.yaml` | 12 |
