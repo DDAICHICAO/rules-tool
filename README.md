@@ -1,6 +1,6 @@
 # Egern 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5343d81a067f`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`4cd51a28285a`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.yaml`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -25,16 +25,16 @@ rules:
 | `domain/anthropic.yaml` | 21 |
 | `domain/apple-intelligence.yaml` | 5 |
 | `domain/apple-tvplus.yaml` | 8 |
-| `domain/apple.yaml` | 1708 |
-| `domain/apple@cn.yaml` | 304 |
+| `domain/apple.yaml` | 1709 |
+| `domain/apple@cn.yaml` | 305 |
 | `domain/bahamut.yaml` | 5 |
 | `domain/bilibili.yaml` | 53 |
 | `domain/binance.yaml` | 46 |
-| `domain/category-ads-all.yaml` | 918 |
-| `domain/category-ai-chat-!cn.yaml` | 256 |
+| `domain/category-ads-all.yaml` | 905 |
+| `domain/category-ai-chat-!cn.yaml` | 257 |
 | `domain/category-pt.yaml` | 127 |
 | `domain/cloudflare.yaml` | 76 |
-| `domain/cn.yaml` | 8704 |
+| `domain/cn.yaml` | 8735 |
 | `domain/cursor.yaml` | 5 |
 | `domain/dazn.yaml` | 8 |
 | `domain/deepseek.yaml` | 2 |
@@ -45,13 +45,13 @@ rules:
 | `domain/dropbox.yaml` | 25 |
 | `domain/epicgames.yaml` | 33 |
 | `domain/facebook.yaml` | 397 |
-| `domain/geolocation-!cn.yaml` | 26179 |
-| `domain/geolocation-!cn@cn.yaml` | 1129 |
+| `domain/geolocation-!cn.yaml` | 26174 |
+| `domain/geolocation-!cn@cn.yaml` | 1130 |
 | `domain/github-copilot.yaml` | 7 |
-| `domain/github.yaml` | 66 |
+| `domain/github.yaml` | 47 |
 | `domain/google-drive.yaml` | 6 |
-| `domain/google-gemini.yaml` | 63 |
-| `domain/google.yaml` | 1156 |
+| `domain/google-gemini.yaml` | 64 |
+| `domain/google.yaml` | 1157 |
 | `domain/google@cn.yaml` | 126 |
 | `domain/hbo.yaml` | 65 |
 | `domain/hulu.yaml` | 48 |
@@ -59,7 +59,7 @@ rules:
 | `domain/instagram.yaml` | 74 |
 | `domain/linkedin.yaml` | 12 |
 | `domain/mega.yaml` | 7 |
-| `domain/microsoft.yaml` | 765 |
+| `domain/microsoft.yaml` | 747 |
 | `domain/microsoft@cn.yaml` | 189 |
 | `domain/netflix.yaml` | 28 |
 | `domain/nintendo.yaml` | 124 |
@@ -79,15 +79,15 @@ rules:
 | `domain/steam.yaml` | 61 |
 | `domain/steam@cn.yaml` | 18 |
 | `domain/telegram.yaml` | 22 |
-| `domain/tiktok.yaml` | 40 |
+| `domain/tiktok.yaml` | 44 |
 | `domain/twitch.yaml` | 35 |
-| `domain/twitter.yaml` | 25 |
+| `domain/twitter.yaml` | 26 |
 | `domain/whatsapp.yaml` | 11 |
 | `domain/xai.yaml` | 5 |
 | `domain/xbox.yaml` | 42 |
 | `domain/youtube.yaml` | 194 |
 | `ip/apple.yaml` | 21 |
-| `ip/cn.yaml` | 8481 |
+| `ip/cn.yaml` | 8482 |
 | `ip/google.yaml` | 1101 |
 | `ip/private.yaml` | 18 |
 | `ip/telegram.yaml` | 12 |
