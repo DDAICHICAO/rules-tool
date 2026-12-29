@@ -8209,6 +8209,7 @@ IP-CIDR6,2408:8a00:c000::/36,no-resolve
 IP-CIDR6,2408:8a00:d000::/37,no-resolve
 IP-CIDR6,2408:8a00:e000::/35,no-resolve
 IP-CIDR6,2408:8a01::/36,no-resolve
+IP-CIDR6,2408:8a01:a0ff::/48,no-resolve
 IP-CIDR6,2408:8a02:b110::/44,no-resolve
 IP-CIDR6,2408:8a02:b120::/44,no-resolve
 IP-CIDR6,2408:8a03:ef00::/40,no-resolve
