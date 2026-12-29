@@ -14,6 +14,7 @@ HOST-SUFFIX,api-extractor.com,microsoft
 HOST-SUFFIX,apihub-internal.cn,microsoft
 HOST-SUFFIX,apisof.net,microsoft
 HOST-SUFFIX,appcenter.ms,microsoft
+HOST-SUFFIX,applicationinsights.azure.com,microsoft
 HOST-SUFFIX,applicationinsights.io,microsoft
 HOST-SUFFIX,applicationinsights.net,microsoft
 HOST-SUFFIX,appserviceenvironment.cn,microsoft
@@ -87,6 +88,7 @@ HOST-SUFFIX,azurecosmosdb.info,microsoft
 HOST-SUFFIX,azurecosmosdb.net,microsoft
 HOST-SUFFIX,azurecr-test.cn,microsoft
 HOST-SUFFIX,azurecr.cn,microsoft
+HOST-SUFFIX,azurecr.io,microsoft
 HOST-SUFFIX,azuredatabricks.net,microsoft
 HOST-SUFFIX,azuredevopslaunch.com,microsoft
 HOST-SUFFIX,azuredigitaltwin.com,microsoft
@@ -248,9 +250,9 @@ HOST-SUFFIX,ie11.com,microsoft
 HOST-SUFFIX,ie8.co,microsoft
 HOST-SUFFIX,ie9.com,microsoft
 HOST-SUFFIX,imaginecup.pl,microsoft
-HOST-SUFFIX,in.applicationinsights.azure.com,microsoft
 HOST-SUFFIX,ingads.com,microsoft
 HOST-SUFFIX,insiderdevtour.com,microsoft
+HOST-SUFFIX,int-azure-api.net,microsoft
 HOST-SUFFIX,internetexplorer.co,microsoft
 HOST-SUFFIX,internetexplorer.com,microsoft
 HOST-SUFFIX,intunewiki.com,microsoft
@@ -604,6 +606,7 @@ HOST-SUFFIX,wbd.ms,microsoft
 HOST-SUFFIX,what-fan.net,microsoft
 HOST-SUFFIX,windows,microsoft
 HOST-SUFFIX,windows-int.net,microsoft
+HOST-SUFFIX,windows-ppe.net,microsoft
 HOST-SUFFIX,windows.com,microsoft
 HOST-SUFFIX,windows.net,microsoft
 HOST-SUFFIX,windows.nl,microsoft
@@ -665,7 +668,6 @@ HOST,copilot-workspace.githubnext.com,microsoft
 HOST,copilotprodattachments.blob.core.windows.net,microsoft
 HOST,crl.microsoft.com,microsoft
 HOST,ctldl.windowsupdate.com,microsoft
-HOST,dc.applicationinsights.azure.com,microsoft
 HOST,dc.services.visualstudio.com,microsoft
 HOST,default.exp-tas.com,microsoft
 HOST,developer.microsoft.com,microsoft
@@ -689,7 +691,6 @@ HOST,itacademy.download.prss.microsoft.com,microsoft
 HOST,itacademyuat.download.prss.microsoft.com,microsoft
 HOST,lex.download.prss.microsoft.com,microsoft
 HOST,lexuat.download.prss.microsoft.com,microsoft
-HOST,live.applicationinsights.azure.com,microsoft
 HOST,location.microsoft.com,microsoft
 HOST,mbs.download.prss.microsoft.com,microsoft
 HOST,mpnbenefits.download.prss.microsoft.com,microsoft
@@ -714,26 +715,6 @@ HOST,packages.microsoft.com,microsoft
 HOST,poshtestgallery.cloudapp.net,microsoft
 HOST,prodforza.blob.core.windows.net,microsoft
 HOST,production-copilot-host-westus.webpubsub.azure.com,microsoft
-HOST,productionresultssa0.blob.core.windows.net,microsoft
-HOST,productionresultssa1.blob.core.windows.net,microsoft
-HOST,productionresultssa10.blob.core.windows.net,microsoft
-HOST,productionresultssa11.blob.core.windows.net,microsoft
-HOST,productionresultssa12.blob.core.windows.net,microsoft
-HOST,productionresultssa13.blob.core.windows.net,microsoft
-HOST,productionresultssa14.blob.core.windows.net,microsoft
-HOST,productionresultssa15.blob.core.windows.net,microsoft
-HOST,productionresultssa16.blob.core.windows.net,microsoft
-HOST,productionresultssa17.blob.core.windows.net,microsoft
-HOST,productionresultssa18.blob.core.windows.net,microsoft
-HOST,productionresultssa19.blob.core.windows.net,microsoft
-HOST,productionresultssa2.blob.core.windows.net,microsoft
-HOST,productionresultssa3.blob.core.windows.net,microsoft
-HOST,productionresultssa4.blob.core.windows.net,microsoft
-HOST,productionresultssa5.blob.core.windows.net,microsoft
-HOST,productionresultssa6.blob.core.windows.net,microsoft
-HOST,productionresultssa7.blob.core.windows.net,microsoft
-HOST,productionresultssa8.blob.core.windows.net,microsoft
-HOST,productionresultssa9.blob.core.windows.net,microsoft
 HOST,psg-int-centralus.cloudapp.net,microsoft
 HOST,psg-int-eastus.cloudapp.net,microsoft
 HOST,rink.hockeyapp.net,microsoft

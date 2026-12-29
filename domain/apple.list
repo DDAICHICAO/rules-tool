@@ -1531,6 +1531,7 @@ HOST,cstat.apple.com,apple
 HOST,cstat.cdn-apple.com,apple
 HOST,dd-cdn.origin-apple.com.akadns.net,apple
 HOST,dejavu.apple.com,apple
+HOST,device-config.pcms.apple.com,apple
 HOST,devimages-cdn.apple.com,apple
 HOST,devstreaming-cdn.apple.com,apple
 HOST,discussionschinese.apple.com,apple

@@ -134,6 +134,7 @@ HOST,cstat.apple.com,apple@cn
 HOST,cstat.cdn-apple.com,apple@cn
 HOST,dd-cdn.origin-apple.com.akadns.net,apple@cn
 HOST,dejavu.apple.com,apple@cn
+HOST,device-config.pcms.apple.com,apple@cn
 HOST,devimages-cdn.apple.com,apple@cn
 HOST,devstreaming-cdn.apple.com,apple@cn
 HOST,discussionschinese.apple.com,apple@cn

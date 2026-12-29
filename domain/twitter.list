@@ -22,4 +22,5 @@ HOST-SUFFIX,twttr.net,twitter
 HOST-SUFFIX,twvid.com,twitter
 HOST-SUFFIX,vine.co,twitter
 HOST-SUFFIX,x.com,twitter
+HOST,ads-api.twitter.com,twitter
 HOST,o30969.ingest.us.sentry.io,twitter

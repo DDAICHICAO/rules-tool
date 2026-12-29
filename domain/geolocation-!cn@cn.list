@@ -717,6 +717,7 @@ HOST,dc1.ksn.kaspersky-labs.com,geolocation-!cn@cn
 HOST,dd-cdn.origin-apple.com.akadns.net,geolocation-!cn@cn
 HOST,dejavu.apple.com,geolocation-!cn@cn
 HOST,developer.microsoft.com,geolocation-!cn@cn
+HOST,device-config.pcms.apple.com,geolocation-!cn@cn
 HOST,devimages-cdn.apple.com,geolocation-!cn@cn
 HOST,devstreaming-cdn.apple.com,geolocation-!cn@cn
 HOST,dg-meta.video.google.com,geolocation-!cn@cn

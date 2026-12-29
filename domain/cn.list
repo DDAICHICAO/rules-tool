@@ -668,6 +668,7 @@ HOST-SUFFIX,aihst8.com,cn
 HOST-SUFFIX,aihuishou.com,cn
 HOST-SUFFIX,aiketour.com,cn
 HOST-SUFFIX,aiops.com,cn
+HOST-SUFFIX,aipage.cn,cn
 HOST-SUFFIX,aipage.com,cn
 HOST-SUFFIX,aipai.com,cn
 HOST-SUFFIX,aiqicha.baidu.com,cn
@@ -801,6 +802,12 @@ HOST-SUFFIX,allday.work,cn
 HOST-SUFFIX,allflow.cn,cn
 HOST-SUFFIX,allhistory.com,cn
 HOST-SUFFIX,alloyteam.com,cn
+HOST-SUFFIX,allsaints.group,cn
+HOST-SUFFIX,allsaints.site,cn
+HOST-SUFFIX,allsaints.tv,cn
+HOST-SUFFIX,allsaintsapp.cn,cn
+HOST-SUFFIX,allsaintsm.com,cn
+HOST-SUFFIX,allsaintsmusic.com,cn
 HOST-SUFFIX,allwinnertech.com,cn
 HOST-SUFFIX,allyes.com,cn
 HOST-SUFFIX,alog.umeng.com,cn
@@ -924,6 +931,11 @@ HOST-SUFFIX,asklib.com,cn
 HOST-SUFFIX,asklink.com,cn
 HOST-SUFFIX,asktug.com,cn
 HOST-SUFFIX,asmlink.cn,cn
+HOST-SUFFIX,asofme.cn,cn
+HOST-SUFFIX,asofme.com,cn
+HOST-SUFFIX,asofone.cn,cn
+HOST-SUFFIX,asofone.com,cn
+HOST-SUFFIX,asofone.xyz,cn
 HOST-SUFFIX,aspect-upush.umeng.com,cn
 HOST-SUFFIX,assp.sohu.com,cn
 HOST-SUFFIX,astral-vector.com,cn
@@ -1003,6 +1015,7 @@ HOST-SUFFIX,baidufree.com,cn
 HOST-SUFFIX,baidupan.com,cn
 HOST-SUFFIX,baidupcs.com,cn
 HOST-SUFFIX,baidustatic.com,cn
+HOST-SUFFIX,baiduyijian.com,cn
 HOST-SUFFIX,baiduyuncdn.cn,cn
 HOST-SUFFIX,baiduyuncdn.com,cn
 HOST-SUFFIX,baiduyuncdn.net,cn
@@ -1070,6 +1083,7 @@ HOST-SUFFIX,bce-cdn.cn,cn
 HOST-SUFFIX,bce-cdn.com,cn
 HOST-SUFFIX,bce-cdn.net,cn
 HOST-SUFFIX,bcebos.com,cn
+HOST-SUFFIX,bcehost.com,cn
 HOST-SUFFIX,bcelive.com,cn
 HOST-SUFFIX,bcfmglobal.com,cn
 HOST-SUFFIX,bcvbw.com,cn
@@ -1552,6 +1566,7 @@ HOST-SUFFIX,cczq.net,cn
 HOST-SUFFIX,cd.file.myqcloud.com,cn
 HOST-SUFFIX,cd120.com,cn
 HOST-SUFFIX,cd120.info,cn
+HOST-SUFFIX,cddyjy.com,cn
 HOST-SUFFIX,cdkeynogap.com,cn
 HOST-SUFFIX,cdn-go.cn,cn
 HOST-SUFFIX,cdn20.com,cn
@@ -1730,6 +1745,7 @@ HOST-SUFFIX,cg3da.com,cn
 HOST-SUFFIX,cgames.com,cn
 HOST-SUFFIX,cgbchina.com.cn,cn
 HOST-SUFFIX,cgigc.com.cn,cn
+HOST-SUFFIX,cgsan.com,cn
 HOST-SUFFIX,cgws.com,cn
 HOST-SUFFIX,cgyouxi.com,cn
 HOST-SUFFIX,ch.com,cn
@@ -1751,6 +1767,7 @@ HOST-SUFFIX,chaoxing.com,cn
 HOST-SUFFIX,chaoxingv.com,cn
 HOST-SUFFIX,chashebao.com,cn
 HOST-SUFFIX,chaspark.com,cn
+HOST-SUFFIX,chat.baidu.com,cn
 HOST-SUFFIX,chat.top,cn
 HOST-SUFFIX,chatdrama.cn,cn
 HOST-SUFFIX,chatdrama.net,cn
@@ -2078,6 +2095,7 @@ HOST-SUFFIX,cmread.com,cn
 HOST-SUFFIX,cmvideo.cn,cn
 HOST-SUFFIX,cn,cn
 HOST-SUFFIX,cn-beijing.aliyuncs.com,cn
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,cn
 HOST-SUFFIX,cn-chengdu.aliyuncs.com,cn
 HOST-SUFFIX,cn-guangzhou.aliyuncs.com,cn
 HOST-SUFFIX,cn-ha.mqtt.io.mi.com,cn
@@ -2348,6 +2366,7 @@ HOST-SUFFIX,cyctapp.com,cn
 HOST-SUFFIX,cydiabc.top,cn
 HOST-SUFFIX,cyol.com,cn
 HOST-SUFFIX,cyol.net,cn
+HOST-SUFFIX,cysuo.com,cn
 HOST-SUFFIX,cyts.com,cn
 HOST-SUFFIX,cytxl.com.cn,cn
 HOST-SUFFIX,cyzone.cn,cn
@@ -2388,6 +2407,7 @@ HOST-SUFFIX,daogou.ai,cn
 HOST-SUFFIX,daojia.com,cn
 HOST-SUFFIX,daotudashi.com,cn
 HOST-SUFFIX,daovoice.io,cn
+HOST-SUFFIX,dashscope.aliyuncs.com,cn
 HOST-SUFFIX,data.mistat.india.xiaomi.com,cn
 HOST-SUFFIX,data.mistat.intl.xiaomi.com,cn
 HOST-SUFFIX,data.mistat.rus.xiaomi.com,cn
@@ -2640,6 +2660,7 @@ HOST-SUFFIX,douban.fm,cn
 HOST-SUFFIX,doubanio.com,cn
 HOST-SUFFIX,doubao-dev.com,cn
 HOST-SUFFIX,doubao.com,cn
+HOST-SUFFIX,doubao.link,cn
 HOST-SUFFIX,doubaoapps.com,cn
 HOST-SUFFIX,doubaocdn.com,cn
 HOST-SUFFIX,doubo03.com,cn
@@ -4534,6 +4555,7 @@ HOST-SUFFIX,kcbebank.com,cn
 HOST-SUFFIX,kcdnvip.com,cn
 HOST-SUFFIX,kcttpa.com,cn
 HOST-SUFFIX,kd100.com,cn
+HOST-SUFFIX,kdgalaxy.com,cn
 HOST-SUFFIX,kdocs.cn,cn
 HOST-SUFFIX,kdslife.com,cn
 HOST-SUFFIX,ke.com,cn
@@ -5242,6 +5264,7 @@ HOST-SUFFIX,mingxuan.store,cn
 HOST-SUFFIX,mingyuanfund.com,cn
 HOST-SUFFIX,mingyuanyun.com,cn
 HOST-SUFFIX,minhangshi.com,cn
+HOST-SUFFIX,minimax.cn,cn
 HOST-SUFFIX,minimaxi.com,cn
 HOST-SUFFIX,minitiao.com,cn
 HOST-SUFFIX,mioffice.cn,cn
@@ -5294,6 +5317,7 @@ HOST-SUFFIX,modelarts-infer.com,cn
 HOST-SUFFIX,modelarts-maas.cn,cn
 HOST-SUFFIX,modelarts-maas.com,cn
 HOST-SUFFIX,modelers.cn,cn
+HOST-SUFFIX,modelscope.cn,cn
 HOST-SUFFIX,modernjs.cn,cn
 HOST-SUFFIX,modex.com.cn,cn
 HOST-SUFFIX,moedu.com,cn
@@ -5957,6 +5981,7 @@ HOST-SUFFIX,qianuni.com,cn
 HOST-SUFFIX,qianwen.aliyun.com,cn
 HOST-SUFFIX,qianwen.com,cn
 HOST-SUFFIX,qianwenai.com,cn
+HOST-SUFFIX,qianwenaiapi.com,cn
 HOST-SUFFIX,qianxin.com,cn
 HOST-SUFFIX,qianxincdn.com,cn
 HOST-SUFFIX,qianxuecloud.com,cn
@@ -6416,6 +6441,7 @@ HOST-SUFFIX,shzq.com,cn
 HOST-SUFFIX,si12333.cn,cn
 HOST-SUFFIX,sichuanair.com,cn
 HOST-SUFFIX,sifou.com,cn
+HOST-SUFFIX,siliconflow.cn,cn
 HOST-SUFFIX,simei8.com,cn
 HOST-SUFFIX,simuwang.com,cn
 HOST-SUFFIX,sina,cn
@@ -6849,6 +6875,7 @@ HOST-SUFFIX,tencentcloud.com,cn
 HOST-SUFFIX,tencentcloudapi.com,cn
 HOST-SUFFIX,tencentcloudclub.com,cn
 HOST-SUFFIX,tencentcloudcr.com,cn
+HOST-SUFFIX,tencentcloudmaas.com,cn
 HOST-SUFFIX,tencentcloudmarket.com,cn
 HOST-SUFFIX,tencentcloudns.com,cn
 HOST-SUFFIX,tencentcloudsec.com,cn
@@ -6867,6 +6894,7 @@ HOST-SUFFIX,tencenteiam.com,cn
 HOST-SUFFIX,tencentelasticsearch.com,cn
 HOST-SUFFIX,tencentid.com,cn
 HOST-SUFFIX,tencentidentity.com,cn
+HOST-SUFFIX,tencentmaas.com,cn
 HOST-SUFFIX,tencentmiying.com,cn
 HOST-SUFFIX,tencentmusic.com,cn
 HOST-SUFFIX,tencentproxy.com,cn
@@ -8166,6 +8194,7 @@ HOST-SUFFIX,yinhang123.net,cn
 HOST-SUFFIX,yinxiang.com,cn
 HOST-SUFFIX,yinyuetai.com,cn
 HOST-SUFFIX,yinzhaowang.com,cn
+HOST-SUFFIX,yiqiaigc.com,cn
 HOST-SUFFIX,yiqianbao.com,cn
 HOST-SUFFIX,yiqifa.com,cn
 HOST-SUFFIX,yiqifa.org,cn
@@ -8176,6 +8205,7 @@ HOST-SUFFIX,yiwan.com,cn
 HOST-SUFFIX,yiwanzhushou.com,cn
 HOST-SUFFIX,yixc.com,cn
 HOST-SUFFIX,yixi.tv,cn
+HOST-SUFFIX,yiyan.baidu.com,cn
 HOST-SUFFIX,yiyaojd.com,cn
 HOST-SUFFIX,yiyouliao.com,cn
 HOST-SUFFIX,yizhibo.com,cn
@@ -8545,6 +8575,7 @@ HOST-SUFFIX,zjol.com.cn,cn
 HOST-SUFFIX,zjshulong.com,cn
 HOST-SUFFIX,zjstv.com,cn
 HOST-SUFFIX,zjxhedu.com,cn
+HOST-SUFFIX,zjxingyun.xin,cn
 HOST-SUFFIX,zjytxd.cn,cn
 HOST-SUFFIX,zjytxp.cn,cn
 HOST-SUFFIX,zjzs.net,cn
