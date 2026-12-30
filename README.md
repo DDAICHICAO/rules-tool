@@ -1,6 +1,6 @@
 # Surge 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`4cd51a28285a`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`a2754c673bae`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.list`
 - **支持域名规则类型**：精确、后缀、关键词（不含正则）
@@ -42,7 +42,7 @@ RULE-SET,https://raw.githubusercontent.com/DDAICHICAO/rules-tool/surge/domain/ge
 | `domain/dropbox.list` | 25 |
 | `domain/epicgames.list` | 30 |
 | `domain/facebook.list` | 397 |
-| `domain/geolocation-!cn.list` | 26016 |
+| `domain/geolocation-!cn.list` | 26018 |
 | `domain/geolocation-!cn@cn.list` | 1124 |
 | `domain/github-copilot.list` | 7 |
 | `domain/github.list` | 46 |
@@ -50,7 +50,7 @@ RULE-SET,https://raw.githubusercontent.com/DDAICHICAO/rules-tool/surge/domain/ge
 | `domain/google-gemini.list` | 64 |
 | `domain/google.list` | 1155 |
 | `domain/google@cn.list` | 124 |
-| `domain/hbo.list` | 65 |
+| `domain/hbo.list` | 66 |
 | `domain/hulu.list` | 48 |
 | `domain/icloud.list` | 56 |
 | `domain/instagram.list` | 74 |
