@@ -1,6 +1,6 @@
 # sing-box 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`4cd51a28285a`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`a2754c673bae`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.srs`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -46,7 +46,7 @@
 | `domain/dropbox.srs` | 25 |
 | `domain/epicgames.srs` | 33 |
 | `domain/facebook.srs` | 397 |
-| `domain/geolocation-!cn.srs` | 26174 |
+| `domain/geolocation-!cn.srs` | 26176 |
 | `domain/geolocation-!cn@cn.srs` | 1130 |
 | `domain/github-copilot.srs` | 7 |
 | `domain/github.srs` | 47 |
@@ -54,7 +54,7 @@
 | `domain/google-gemini.srs` | 64 |
 | `domain/google.srs` | 1157 |
 | `domain/google@cn.srs` | 126 |
-| `domain/hbo.srs` | 65 |
+| `domain/hbo.srs` | 66 |
 | `domain/hulu.srs` | 48 |
 | `domain/icloud.srs` | 56 |
 | `domain/instagram.srs` | 74 |
