@@ -1,6 +1,6 @@
 # Egern 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`cdf6ca802e65`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`eb1a975c2602`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.yaml`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -30,11 +30,11 @@ rules:
 | `domain/bahamut.yaml` | 5 |
 | `domain/bilibili.yaml` | 53 |
 | `domain/binance.yaml` | 46 |
-| `domain/category-ads-all.yaml` | 905 |
+| `domain/category-ads-all.yaml` | 906 |
 | `domain/category-ai-chat-!cn.yaml` | 258 |
 | `domain/category-pt.yaml` | 127 |
 | `domain/cloudflare.yaml` | 76 |
-| `domain/cn.yaml` | 8736 |
+| `domain/cn.yaml` | 8739 |
 | `domain/cursor.yaml` | 5 |
 | `domain/dazn.yaml` | 8 |
 | `domain/deepseek.yaml` | 2 |
@@ -45,13 +45,13 @@ rules:
 | `domain/dropbox.yaml` | 25 |
 | `domain/epicgames.yaml` | 33 |
 | `domain/facebook.yaml` | 397 |
-| `domain/geolocation-!cn.yaml` | 26177 |
+| `domain/geolocation-!cn.yaml` | 26183 |
 | `domain/geolocation-!cn@cn.yaml` | 1130 |
 | `domain/github-copilot.yaml` | 7 |
 | `domain/github.yaml` | 47 |
 | `domain/google-drive.yaml` | 6 |
 | `domain/google-gemini.yaml` | 64 |
-| `domain/google.yaml` | 1157 |
+| `domain/google.yaml` | 1159 |
 | `domain/google@cn.yaml` | 126 |
 | `domain/hbo.yaml` | 66 |
 | `domain/hulu.yaml` | 48 |
