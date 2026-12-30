@@ -1,6 +1,6 @@
 # mihomo 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`4cd51a28285a`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`a2754c673bae`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.mrs`
 - **支持域名规则类型**：精确、后缀（不含关键词与通用正则）
@@ -51,7 +51,7 @@ rule-providers:
 | `domain/dropbox.mrs` | 25 |
 | `domain/epicgames.mrs` | 30 |
 | `domain/facebook.mrs` | 397 |
-| `domain/geolocation-!cn.mrs` | 26016 |
+| `domain/geolocation-!cn.mrs` | 26018 |
 | `domain/geolocation-!cn@cn.mrs` | 1124 |
 | `domain/github-copilot.mrs` | 7 |
 | `domain/github.mrs` | 46 |
@@ -59,7 +59,7 @@ rule-providers:
 | `domain/google-gemini.mrs` | 64 |
 | `domain/google.mrs` | 1155 |
 | `domain/google@cn.mrs` | 124 |
-| `domain/hbo.mrs` | 65 |
+| `domain/hbo.mrs` | 66 |
 | `domain/hulu.mrs` | 48 |
 | `domain/icloud.mrs` | 56 |
 | `domain/instagram.mrs` | 74 |
