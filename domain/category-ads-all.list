@@ -120,6 +120,7 @@ HOST-SUFFIX,ads.yandex,category-ads-all
 HOST-SUFFIX,ads.yandex.ru,category-ads-all
 HOST-SUFFIX,ads.youtube.com,category-ads-all
 HOST-SUFFIX,adsadvisor.io,category-ads-all
+HOST-SUFFIX,adsbygoogle.com,category-ads-all
 HOST-SUFFIX,adscdn.baidu.com,category-ads-all
 HOST-SUFFIX,adsclick.qq.com,category-ads-all
 HOST-SUFFIX,adse.wsa.ximalaya.com,category-ads-all
