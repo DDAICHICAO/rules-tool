@@ -1,6 +1,6 @@
 # Egern 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`a54b31984463`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`0630bc5add48`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.yaml`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -45,7 +45,7 @@ rules:
 | `domain/dropbox.yaml` | 25 |
 | `domain/epicgames.yaml` | 33 |
 | `domain/facebook.yaml` | 397 |
-| `domain/geolocation-!cn.yaml` | 26184 |
+| `domain/geolocation-!cn.yaml` | 26186 |
 | `domain/geolocation-!cn@cn.yaml` | 1130 |
 | `domain/github-copilot.yaml` | 7 |
 | `domain/github.yaml` | 47 |
