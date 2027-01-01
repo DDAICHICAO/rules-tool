@@ -1264,6 +1264,7 @@ HOST-SUFFIX,alexa.com,geolocation-!cn
 HOST-SUFFIX,alexafund.cn,geolocation-!cn
 HOST-SUFFIX,alexafund.com.cn,geolocation-!cn
 HOST-SUFFIX,alexanderstreet.com,geolocation-!cn
+HOST-SUFFIX,alfa.fp.f6.security,geolocation-!cn
 HOST-SUFFIX,alfa.me,geolocation-!cn
 HOST-SUFFIX,alfabank.ru,geolocation-!cn
 HOST-SUFFIX,alfabank.sale,geolocation-!cn
@@ -22617,6 +22618,7 @@ HOST-SUFFIX,vsphere.net,geolocation-!cn
 HOST-SUFFIX,vtb-direct.com,geolocation-!cn
 HOST-SUFFIX,vtb-grants.fut.ru,geolocation-!cn
 HOST-SUFFIX,vtb.com,geolocation-!cn
+HOST-SUFFIX,vtb.fp.f6.security,geolocation-!cn
 HOST-SUFFIX,vtb.ru,geolocation-!cn
 HOST-SUFFIX,vtbbo.ru,geolocation-!cn
 HOST-SUFFIX,vtbglobalperspectives.com,geolocation-!cn
