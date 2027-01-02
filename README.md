@@ -1,6 +1,6 @@
 # sing-box 规则分支
 
-本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`6b562c476622`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
+本分支由 GitHub Actions 自动构建并推送，域名上游为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)（`5d526cdba0b0`），IP 上游聚合自 `china-operator-ip`、`17mon`、`chnroutes2` 与 `iptoasn`。
 
 - **产物格式**：`.srs`
 - **支持域名规则类型**：精确、后缀、关键词、正则
@@ -88,7 +88,7 @@
 | `domain/xbox.srs` | 42 |
 | `domain/youtube.srs` | 194 |
 | `ip/apple.srs` | 21 |
-| `ip/cn.srs` | 8494 |
+| `ip/cn.srs` | 8754 |
 | `ip/google.srs` | 1101 |
 | `ip/private.srs` | 18 |
 | `ip/telegram.srs` | 12 |
